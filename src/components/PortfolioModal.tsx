@@ -74,7 +74,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
                 <img
                   src={member.image}
                   alt={member.name}
-                  className="w-11 h-11 rounded-full object-cover border-2 border-blue-500/80 shadow-md"
+                  className="w-11 h-11 rounded-full object-cover border-2 border-emerald-400/80 shadow-md"
                 />
                 <span className="absolute bottom-0 right-0 w-3 h-3 bg-emerald-400 border-2 border-slate-900 rounded-full" />
               </div>
@@ -83,7 +83,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
                   <h3 className="font-heading font-bold text-lg text-white leading-tight">
                     {member.name}
                   </h3>
-                  <span className="hidden sm:inline-block px-2.5 py-0.5 text-[10px] font-mono tracking-wider font-semibold uppercase bg-blue-500/20 text-blue-400 border border-blue-500/30 rounded-full">
+                  <span className="hidden sm:inline-block px-2.5 py-0.5 text-[10px] font-mono tracking-wider font-semibold uppercase bg-emerald-400/15 text-emerald-300 border border-emerald-400/30 rounded-full">
                     {t.livePreview}
                   </span>
                 </div>
@@ -101,18 +101,18 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
                   onClick={() => setActiveTab('iframe')}
                   className={`px-3 py-1 text-xs font-semibold rounded-lg transition-all flex items-center space-x-1.5 ${
                     activeTab === 'iframe'
-                      ? 'bg-blue-600 text-white shadow-md'
+                      ? 'bg-emerald-500 text-white shadow-md'
                       : 'text-slate-400 hover:text-white'
                   }`}
                 >
                   <Globe className="w-3.5 h-3.5" />
-                  <span>Live Site</span>
+                  <span>{language === 'id' ? 'Contoh Web' : 'Sample Site'}</span>
                 </button>
                 <button
                   onClick={() => setActiveTab('details')}
                   className={`px-3 py-1 text-xs font-semibold rounded-lg transition-all flex items-center space-x-1.5 ${
                     activeTab === 'details'
-                      ? 'bg-blue-600 text-white shadow-md'
+                      ? 'bg-emerald-500 text-white shadow-md'
                       : 'text-slate-400 hover:text-white'
                   }`}
                 >
@@ -172,7 +172,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
                 {/* Loading Overlay */}
                 {isLoading && (
                   <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-slate-950/90 text-slate-300">
-                    <RefreshCw className="w-8 h-8 text-blue-500 animate-spin mb-3" />
+                    <RefreshCw className="w-8 h-8 text-emerald-400 animate-spin mb-3" />
                     <p className="text-sm font-medium animate-pulse">{t.loading}</p>
                   </div>
                 )}
@@ -191,9 +191,9 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
               <div className="w-full h-full p-8 overflow-y-auto bg-slate-900 text-slate-200 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center space-x-3 mb-4">
-                    <Sparkles className="w-6 h-6 text-blue-400" />
+                    <Sparkles className="w-6 h-6 text-emerald-300" />
                     <h4 className="text-2xl font-heading font-bold text-white">
-                      {member.name} — Technical Profile
+                      {member.name} - {language === 'id' ? 'Profil Keahlian' : 'Skill Profile'}
                     </h4>
                   </div>
                   
@@ -209,7 +209,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
                       {member.skills.map((skill, idx) => (
                         <span
                           key={idx}
-                          className="px-4 py-2 text-sm font-semibold rounded-xl bg-blue-500/10 text-blue-400 border border-blue-500/20 shadow-sm"
+                          className="px-4 py-2 text-sm font-semibold rounded-xl bg-emerald-400/10 text-emerald-300 border border-emerald-400/20 shadow-sm"
                         >
                           {skill}
                         </span>
@@ -223,7 +223,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
                     href={member.portfolioUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center space-x-2 px-6 py-3 bg-blue-600 hover:bg-blue-500 text-white font-semibold rounded-xl transition-all shadow-lg glow-blue"
+                    className="inline-flex items-center space-x-2 px-6 py-3 bg-emerald-500 hover:bg-emerald-400 text-white font-semibold rounded-xl transition-all shadow-lg"
                   >
                     <span>{t.openExternal}</span>
                     <ExternalLink className="w-4 h-4" />
@@ -232,7 +232,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
                     onClick={() => setActiveTab('iframe')}
                     className="px-5 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold rounded-xl transition-colors border border-white/10"
                   >
-                    Return to Live Frame
+                    {language === 'id' ? 'Kembali ke Pratinjau' : 'Back to Preview'}
                   </button>
                 </div>
               </div>

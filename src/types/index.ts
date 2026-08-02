@@ -17,6 +17,7 @@ export interface TeamMember {
   socials: {
     github?: string;
     linkedin?: string;
+    instagram?: string;
     twitter?: string;
     website?: string;
   };

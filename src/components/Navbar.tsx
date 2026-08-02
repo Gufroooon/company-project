@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Sun, Moon, Globe, Menu, X, ArrowUpRight, Sparkles } from 'lucide-react';
+import { Globe, Menu, X, ArrowUpRight, Sparkles } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { useTheme } from '../context/ThemeContext';
 import { translations } from '../data/translations';
 
 export const Navbar: React.FC = () => {
   const { language, toggleLanguage } = useLanguage();
-  const { theme, toggleTheme } = useTheme();
+  const { theme } = useTheme();
   const t = translations[language].nav;
 
   const [isScrolled, setIsScrolled] = useState(false);
@@ -51,7 +51,7 @@ export const Navbar: React.FC = () => {
         className={`pointer-events-auto flex items-center justify-between w-full max-w-5xl transition-all duration-300 rounded-full border shadow-xl backdrop-blur-xl ${
           theme === 'dark'
             ? isScrolled
-              ? 'py-2.5 px-5 bg-slate-950/90 border-blue-500/20 shadow-blue-500/10 text-white'
+              ? 'py-2.5 px-5 bg-slate-950/90 border-emerald-400/20 shadow-emerald-300/10 text-white'
               : 'py-3.5 px-7 bg-slate-900/70 border-white/10 text-white'
             : isScrolled
               ? 'py-2.5 px-5 bg-white/90 border-slate-200 shadow-slate-200/50 text-slate-900'
@@ -60,13 +60,13 @@ export const Navbar: React.FC = () => {
       >
         {/* Brand Logo */}
         <a href="#home" className="flex items-center space-x-2.5 group">
-          <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-blue-600 to-cyan-400 p-0.5 shadow-md group-hover:scale-105 transition-transform">
+          <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-emerald-500 to-lime-300 p-0.5 shadow-md group-hover:scale-105 transition-transform">
             <div className="w-full h-full bg-slate-950 dark:bg-slate-950 light:bg-white rounded-full flex items-center justify-center">
-              <Sparkles className="w-4 h-4 text-cyan-400 group-hover:rotate-12 transition-transform" />
+              <Sparkles className="w-4 h-4 text-emerald-400 group-hover:rotate-12 transition-transform" />
             </div>
           </div>
           <span className="font-heading font-extrabold text-xl tracking-tight text-slate-900 dark:text-white">
-            NEXUS<span className="text-blue-600">.</span>
+            UsahaMaju<span className="text-emerald-500">.</span>
           </span>
         </a>
 
@@ -93,7 +93,7 @@ export const Navbar: React.FC = () => {
                 {isActive && (
                   <motion.div
                     layoutId="activeNavPill"
-                    className="absolute inset-0 bg-blue-600 rounded-full shadow-md"
+                    className="absolute inset-0 bg-emerald-500 rounded-full shadow-md"
                     transition={{ type: 'spring', stiffness: 400, damping: 32 }}
                   />
                 )}
@@ -115,12 +115,12 @@ export const Navbar: React.FC = () => {
             }`}
             title="Switch Language"
           >
-            <Globe className="w-3.5 h-3.5 text-cyan-500" />
+            <Globe className="w-3.5 h-3.5 text-emerald-500" />
             <span className="uppercase">{language}</span>
           </button>
 
           {/* Theme Toggle */}
-          <button
+          {/* <button
             onClick={toggleTheme}
             className={`p-2 rounded-full border transition-all ${
               theme === 'dark'
@@ -132,14 +132,14 @@ export const Navbar: React.FC = () => {
             {theme === 'dark' ? (
               <Sun className="w-4 h-4 text-amber-400" />
             ) : (
-              <Moon className="w-4 h-4 text-blue-600" />
+              <Moon className="w-4 h-4 text-emerald-500" />
             )}
-          </button>
+          </button> */}
 
           {/* Start Project CTA Button */}
           <a
             href="#contact"
-            className="hidden sm:inline-flex items-center space-x-1.5 px-4 py-1.5 text-xs font-semibold text-white bg-blue-600 hover:bg-blue-500 rounded-full shadow-lg hover:shadow-blue-500/25 transition-all border border-blue-400/30"
+            className="hidden sm:inline-flex items-center space-x-1.5 px-4 py-1.5 text-xs font-semibold text-white bg-emerald-500 hover:bg-emerald-400 rounded-full shadow-lg hover:shadow-emerald-300/40 transition-all border border-emerald-300/50"
           >
             <span>{t.startProject}</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
@@ -180,7 +180,7 @@ export const Navbar: React.FC = () => {
                 onClick={() => setMobileMenuOpen(false)}
                 className={`text-base font-semibold py-2.5 px-4 rounded-xl transition-colors ${
                   activeSection === link.id
-                    ? 'bg-blue-600 text-white'
+                    ? 'bg-emerald-500 text-white'
                     : theme === 'dark'
                       ? 'text-slate-300 hover:bg-slate-800'
                       : 'text-slate-700 hover:bg-slate-100'
@@ -192,7 +192,7 @@ export const Navbar: React.FC = () => {
             <a
               href="#contact"
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full text-center py-3 bg-blue-600 text-white font-semibold rounded-2xl shadow-lg mt-2"
+              className="w-full text-center py-3 bg-emerald-500 text-white font-semibold rounded-2xl shadow-lg mt-2"
             >
               {t.startProject}
             </a>

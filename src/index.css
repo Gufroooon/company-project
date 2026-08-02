@@ -72,10 +72,10 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2563eb;
+  background: #34d399;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #1d4ed8;
+  background: #10b981;
 }

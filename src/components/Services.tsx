@@ -1,17 +1,18 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Globe, Smartphone, Layout, Cpu, ShieldCheck, ArrowUpRight } from 'lucide-react';
+import { Globe, Smartphone, Layout, Cpu, ShieldCheck, ArrowUpRight, Megaphone } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { useTheme } from '../context/ThemeContext';
 import { SERVICES_DATA } from '../data/mockData';
 import { translations } from '../data/translations';
 
 const iconMap: Record<string, React.ReactNode> = {
-  Globe: <Globe className="w-7 h-7 text-blue-500" />,
-  Smartphone: <Smartphone className="w-7 h-7 text-cyan-500" />,
-  Layout: <Layout className="w-7 h-7 text-purple-500" />,
+  Globe: <Globe className="w-7 h-7 text-emerald-500" />,
+  Smartphone: <Smartphone className="w-7 h-7 text-green-500" />,
+  Layout: <Layout className="w-7 h-7 text-lime-600" />,
   Cpu: <Cpu className="w-7 h-7 text-emerald-500" />,
-  ShieldCheck: <ShieldCheck className="w-7 h-7 text-sky-500" />,
+  Server: <Megaphone className="w-7 h-7 text-green-500" />,
+  ShieldCheck: <ShieldCheck className="w-7 h-7 text-teal-500" />,
 };
 
 export const Services: React.FC = () => {
@@ -27,8 +28,8 @@ export const Services: React.FC = () => {
         <div className="flex flex-col items-center text-center mb-16 space-y-4">
           <span className={`px-4 py-1.5 rounded-full font-mono text-xs font-bold uppercase tracking-widest border ${
             theme === 'dark'
-              ? 'bg-cyan-500/10 text-cyan-400 border-cyan-500/20'
-              : 'bg-cyan-50 text-cyan-700 border-cyan-200'
+              ? 'bg-emerald-400/10 text-emerald-300 border-emerald-400/20'
+              : 'bg-emerald-50 text-emerald-700 border-emerald-200'
           }`}>
             {t.tag}
           </span>
@@ -53,8 +54,8 @@ export const Services: React.FC = () => {
               transition={{ duration: 0.5, delay: index * 0.08 }}
               className={`${service.colSpan} group relative rounded-3xl border transition-all duration-300 shadow-xl overflow-hidden flex flex-col justify-between p-8 hover:-translate-y-1 ${
                 theme === 'dark'
-                  ? 'glass-card bg-slate-900/90 border-white/15 hover:border-blue-500/50 text-white'
-                  : 'bg-white border-slate-200/90 hover:border-blue-500/50 text-slate-900 shadow-slate-200/50'
+                  ? 'glass-card bg-slate-900/90 border-white/15 hover:border-emerald-400/50 text-white'
+                  : 'bg-white border-emerald-100 hover:border-emerald-300 text-slate-900 shadow-emerald-100/60'
               }`}
             >
               {/* Background Accent Mesh */}
@@ -81,11 +82,11 @@ export const Services: React.FC = () => {
                 </div>
 
                 {/* Subtitle & Title */}
-                <div className="text-xs font-mono text-cyan-600 dark:text-cyan-400 mb-1 font-bold uppercase tracking-wider">
+                <div className="text-xs font-mono text-emerald-600 dark:text-emerald-300 mb-1 font-bold uppercase tracking-wider">
                   {service.subtitle[language]}
                 </div>
                 
-                <h3 className="font-heading font-bold text-2xl text-slate-900 dark:text-white mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                <h3 className="font-heading font-bold text-2xl text-slate-900 dark:text-white mb-3 group-hover:text-emerald-600 dark:group-hover:text-emerald-300 transition-colors">
                   {t.bento[service.id === 'web-dev' ? 'web' : service.id === 'mobile-dev' ? 'mobile' : service.id === 'ui-ux' ? 'design' : service.id === 'system-integration' ? 'integration' : 'support']?.title || service.title[language]}
                 </h3>
 
@@ -115,7 +116,7 @@ export const Services: React.FC = () => {
 
                 <a
                   href="#contact"
-                  className="p-2 rounded-xl bg-blue-600/10 text-blue-600 dark:text-blue-400 hover:bg-blue-600 hover:text-white transition-all flex-shrink-0"
+                  className="p-2 rounded-xl bg-emerald-100 text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-300 hover:bg-emerald-500 hover:text-white transition-all flex-shrink-0"
                   aria-label="Inquire service"
                 >
                   <ArrowUpRight className="w-4 h-4" />

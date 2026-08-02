@@ -6,141 +6,141 @@ export const translations = {
       about: "Tentang",
       team: "Tim Kami",
       contact: "Kontak",
-      startProject: "Mulai Project",
+      startProject: "Konsultasi Gratis",
     },
     hero: {
-      badge: "⚡ DIGITIZE YOUR BUSINESS — 2026 STUDIO",
-      headline: "Kami Bikin Produk Digital Yang Beneran Majuin Bisnis Kamu.",
-      subheadline: "Dari web apps secepat kilat sampai sistem enterprise yang scalable. Tanpa kode acak-acakan, tanpa molor, siap melesat.",
-      ctaPrimary: "Mulai Project",
+      badge: "SOLUSI WEBSITE UNTUK UMKM DAN USAHA MENENGAH",
+      headline: "Website profesional untuk usaha yang ingin lebih dipercaya pelanggan.",
+      subheadline: "Kami membantu UMKM, toko, jasa, kuliner, dan usaha menengah punya website yang rapi, mudah dipahami, terhubung ke WhatsApp, dan siap dipakai untuk promosi.",
+      ctaPrimary: "Konsultasi Sekarang",
       ctaSecondary: "Lihat Layanan",
       stats: {
-        projects: "Project Beres",
-        clients: "Partner Global",
-        satisfaction: "Klien Puas",
-        experience: "Tahun Berpengalaman"
+        projects: "Website Dibuat",
+        clients: "Jenis Usaha Dibantu",
+        satisfaction: "Fokus Kepuasan",
+        experience: "Hari Estimasi Awal"
       },
       codePreview: {
-        file: "DigitalEngine.ts",
-        status: "READY_TO_LAUNCH",
-        speed: "Latency < 10ms",
-        uptime: "99.99% Guaranteed"
+        file: "Paket Website UMKM",
+        status: "SIAP KONSULTASI",
+        speed: "Cepat Dibuka",
+        uptime: "Mudah Dihubungi"
       }
     },
     about: {
-      tag: "KENAPA KAMI",
-      title: "Bukan Agensi Biasa. Kami Partner Eksekusi Kamu.",
-      storyHeading: "Kami gabungin estetika visual kekinian dengan kodingan yang super rapi.",
-      storyBody1: "Nexus Labs hadir buat kamu yang mau produk digital berkelas tanpa birokrasi ribet. Kami gak cuma nulis kode, tapi juga mikirin gimana produk kamu bisa disukai pengguna dan ngasih dampak nyata ke bisnis.",
-      storyBody2: "Fokus kami simpel: eksekusi cepat, tampilan estetik 2026, dan performa tinggi yang siap nampung pertumbuhan bisnis kamu.",
+      tag: "TENTANG KAMI",
+      title: "Kami membuat website yang sederhana dipakai dan serius membantu usaha tumbuh.",
+      storyHeading: "Fokus kami bukan hanya tampilan bagus, tapi website yang jelas, berguna, dan mudah dipahami pelanggan.",
+      storyBody1: "Kami bekerja bersama pemilik usaha untuk menyusun informasi yang penting: profil usaha, produk atau layanan, harga, lokasi, kontak WhatsApp, dan ajakan membeli. Hasilnya adalah website profesional yang bisa langsung dipakai untuk promosi harian.",
+      storyBody2: "Semua dibuat dengan alur kerja rapi, bahasa yang mudah dimengerti, dan desain yang membuat usaha terlihat lebih terpercaya.",
       features: [
         {
-          title: "Eksekusi Cepat",
-          desc: "Pengerjaan terstruktur dengan sprint mingguan. Rilis 40% lebih cepat tanpa ngorbanin kualitas.",
-          highlight: "Speedy Release"
+          title: "Bahasa Mudah Dipahami",
+          desc: "Kami menyusun teks website agar jelas untuk calon pelanggan, tanpa istilah teknis yang membingungkan.",
+          highlight: "Jelas"
         },
         {
-          title: "Arsitektur Scalable",
-          desc: "Kuat nampung jutaan pengunjung bersamaan tanpa kendala lemot atau down.",
-          highlight: "High Capacity"
+          title: "Tampilan Profesional",
+          desc: "Desain bersih, rapi, dan nyaman dibuka dari HP maupun laptop sehingga usaha terlihat lebih meyakinkan.",
+          highlight: "Rapi"
         },
         {
-          title: "Performa & SEO Top",
-          desc: "Loading di bawah 1 detik dengan skor Core Web Vitals 95+ buat Google.",
-          highlight: "Super Fast"
+          title: "Terhubung ke WhatsApp",
+          desc: "Pengunjung bisa langsung bertanya, pesan, atau konsultasi melalui tombol WhatsApp yang mudah ditemukan.",
+          highlight: "Praktis"
         },
         {
-          title: "Desain Modern 2026",
-          desc: "Tampilan aesthetic dan intuitif yang bikin pengunjung langsung percaya dalam 3 detik.",
-          highlight: "Modern Vibe"
+          title: "Cocok untuk Promosi",
+          desc: "Website siap dipakai di bio Instagram, Google Business Profile, kartu nama, brosur, dan iklan online.",
+          highlight: "Siap Promosi"
         },
         {
-          title: "Keamanan Terjamin",
-          desc: "Enkripsi ketat dan standar perlindungan data tingkat tinggi.",
-          highlight: "Safe & Secure"
+          title: "Dibantu dari Awal",
+          desc: "Belum punya materi lengkap? Kami bantu arahkan struktur halaman, urutan konten, dan kebutuhan dasar website.",
+          highlight: "Didampingi"
         }
       ]
     },
     services: {
-      tag: "APA YANG KAMI KERJAKAN",
-      title: "Layanan All-in-One Tanpa Ribet.",
-      subtitle: "Semua kebutuhan digital kamu kami garap dengan standar visual modern dan kodingan paling update.",
+      tag: "LAYANAN KAMI",
+      title: "Paket website yang sesuai untuk kebutuhan usaha.",
+      subtitle: "Mulai dari profil usaha, katalog produk, landing page promosi, sampai integrasi WhatsApp dan optimasi dasar agar calon pelanggan mudah menghubungi Anda.",
       bento: {
         web: {
-          badge: "POPULAR CHOICE",
-          title: "Web & Web Apps Secepat Kilat",
-          desc: "Aplikasi web modern berbasis React, Next.js, dan TypeScript yang ngebut, responsif, dan tampilannya kekinian."
+          badge: "PALING DIMINATI",
+          title: "Website Profil Usaha",
+          desc: "Website lengkap berisi profil, layanan, keunggulan, testimoni, lokasi, dan tombol WhatsApp agar usaha terlihat profesional."
         },
         mobile: {
-          badge: "CROSS-PLATFORM",
-          title: "Aplikasi Mobile iOS & Android",
-          desc: "Aplikasi mobile native yang halus, ringan, dan bikin pengguna betah buka tiap hari."
+          badge: "KATALOG ONLINE",
+          title: "Katalog Produk dan Jasa",
+          desc: "Tampilkan produk, menu, paket layanan, atau portofolio dengan susunan yang mudah dilihat pelanggan dari HP."
         },
         design: {
-          badge: "AESTHETIC UI",
-          title: "UI/UX & Design System",
-          desc: "Desain antarmuka mewah berkelas internasional dengan animasi mikro yang memanjakan mata."
+          badge: "DESAIN BRAND",
+          title: "Desain Halaman yang Rapi",
+          desc: "Tampilan website disesuaikan dengan karakter usaha agar lebih dipercaya dan mudah dibaca semua kalangan."
         },
         integration: {
-          badge: "ENTERPRISE",
-          title: "Integrasi Sistem & Cloud API",
-          desc: "Menghubungkan data, database, dan layanan pihak ketiga dalam satu saluran otomatis."
+          badge: "RESPON CEPAT",
+          title: "Integrasi WhatsApp dan Maps",
+          desc: "Hubungkan website ke WhatsApp, Google Maps/OpenStreetMap, email, dan link penting agar calon pelanggan mudah bertindak."
         },
         support: {
-          badge: "24/7 SUPPORT",
-          title: "Maintenance & Security Guard",
-          desc: "Pemantauan performa 24 jam dan update keamanan rutin biar aplikasi kamu selalu aman terkendali."
+          badge: "PERAWATAN",
+          title: "Maintenance Website",
+          desc: "Bantuan update konten, pengecekan tampilan, dan perbaikan ringan agar website tetap aktif dan nyaman digunakan."
         }
       }
     },
     team: {
-      tag: "ORANG-ORANG HEBAT",
-      title: "Di Balik Kode & Desain Kece.",
-      subtitle: "Klik 'Lihat Portfolio' buat ngintip langsung karya interaktif dari tim kami di dalam modal.",
-      viewPortfolio: "Lihat Portfolio",
+      tag: "TIM KAMI",
+      title: "Tim kecil yang fokus membuat website usaha dengan hasil rapi.",
+      subtitle: "Kami menggabungkan desain, penulisan konten, dan pengembangan website agar pemilik usaha tidak perlu bingung mulai dari mana.",
+      viewPortfolio: "Lihat Contoh Karya",
       modal: {
-        title: "Portofolio & Karya Interaktif",
-        livePreview: "Pratinjau Web Langsung",
-        close: "Tutup Modal",
-        openExternal: "Buka Tab Baru",
-        skillsTitle: "Keahlian Utama",
-        loading: "Memuat portofolio..."
+        title: "Contoh Karya Website",
+        livePreview: "Pratinjau Website",
+        close: "Tutup",
+        openExternal: "Buka Website",
+        skillsTitle: "Keahlian",
+        loading: "Memuat pratinjau..."
       }
     },
     contact: {
-      tag: "NGOBROL SANTAI",
-      title: "Punya Ide Project? Yuk Garap Bareng.",
-      subtitle: "Konsultasikan kebutuhan kamu gratis. Tim kami siap bantu eksekusi dari nol.",
+      tag: "HUBUNGI KAMI",
+      title: "Ingin membuat website untuk usaha Anda?",
+      subtitle: "Ceritakan jenis usaha dan kebutuhan Anda. Kami akan bantu sarankan bentuk website yang paling sesuai.",
       info: {
-        email: "hello@nexuslabs.dev",
-        phone: "+62 812 3456 7890",
-        address: "Jakarta Tech Center, Lt. 18, SCBD, Jakarta, Indonesia",
-        status: "Open For New Projects Q3 / Q4"
+        email: "hello@usahamajuweb.id",
+        phone: "08872235587",
+        address: "Titik lokasi usaha: -6.594711598344686, 106.74786909518572",
+        status: "Siap menerima konsultasi website UMKM"
       },
       form: {
-        nameLabel: "Nama Kamu",
-        namePlaceholder: "cth. Gufron Nadhif",
-        emailLabel: "Email Kamu",
-        emailPlaceholder: "cth. gufron@perusahaan.com",
-        serviceLabel: "Pilih Layanan",
+        nameLabel: "Nama",
+        namePlaceholder: "cth. Budi Santoso",
+        emailLabel: "Email",
+        emailPlaceholder: "cth. nama@email.com",
+        serviceLabel: "Kebutuhan Website",
         budgetLabel: "Estimasi Budget",
-        messageLabel: "Ceritain Detail Project Kamu",
-        messagePlaceholder: "Ceritain singkat ide kamu, target waktu, atau fitur utama yang mau dibuat...",
-        submitBtn: "Kirim Pesan Project",
-        submitting: "Mengirim...",
-        successMsg: "Mantap! Pesan kamu udah masuk. Kami bakal hubungi balik dalam hitungan jam!"
+        messageLabel: "Ceritakan Usaha Anda",
+        messagePlaceholder: "Contoh: Saya punya usaha kuliner dan ingin website berisi menu, lokasi, dan tombol WhatsApp...",
+        submitBtn: "Kirim ke WhatsApp",
+        submitting: "Menyiapkan pesan...",
+        successMsg: "Pesan sudah disiapkan. Kami akan lanjutkan percakapan melalui WhatsApp."
       }
     },
     footer: {
-      tagline: "Bikin produk digital secepat kilat dengan standar visual kekinian.",
-      newsletterTitle: "Dapatkan Update Tren Tech 2026",
-      newsletterDesc: "Info seputar UI/UX modern dan tren teknologi web langsung ke email kamu.",
-      newsletterPlaceholder: "Ketik email kamu...",
-      subscribeBtn: "Subscribe",
-      quickLinks: "Menu Cepat",
+      tagline: "Website profesional untuk UMKM, toko, jasa, kuliner, dan usaha menengah.",
+      newsletterTitle: "Butuh arahan sebelum membuat website?",
+      newsletterDesc: "Masukkan email untuk mendapatkan saran awal seputar website usaha dan kebutuhan promosi digital.",
+      newsletterPlaceholder: "Email Anda...",
+      subscribeBtn: "Kirim",
+      quickLinks: "Menu",
       services: "Layanan",
-      legal: "Privacy • Terms",
-      copyright: "© 2026 Nexus Digital Labs. All rights reserved."
+      legal: "Kebijakan Privasi - Syarat Layanan",
+      copyright: "2026 UsahaMaju Web. All rights reserved."
     }
   },
   en: {
@@ -148,143 +148,143 @@ export const translations = {
       home: "Home",
       services: "Services",
       about: "About",
-      team: "Our Team",
+      team: "Team",
       contact: "Contact",
-      startProject: "Start Project",
+      startProject: "Free Consultation",
     },
     hero: {
-      badge: "⚡ DIGITIZE YOUR BUSINESS — 2026 STUDIO",
-      headline: "We Build Digital Products That Actually Drive Real Growth.",
-      subheadline: "From lightning-fast web apps to scalable enterprise systems. Clean code, zero delays, ready to scale.",
-      ctaPrimary: "Start Project",
-      ctaSecondary: "Explore Services",
+      badge: "WEBSITE SOLUTIONS FOR SMALL AND MEDIUM BUSINESSES",
+      headline: "Professional websites that help customers trust your business.",
+      subheadline: "We help shops, service providers, food businesses, and growing companies build clear websites with WhatsApp contact, product information, and promotion-ready pages.",
+      ctaPrimary: "Consult Now",
+      ctaSecondary: "View Services",
       stats: {
-        projects: "Projects Beres",
-        clients: "Global Partners",
-        satisfaction: "Client Rating",
-        experience: "Years Active"
+        projects: "Websites Built",
+        clients: "Business Types Helped",
+        satisfaction: "Satisfaction Focus",
+        experience: "Initial Timeline"
       },
       codePreview: {
-        file: "DigitalEngine.ts",
-        status: "READY_TO_LAUNCH",
-        speed: "Latency < 10ms",
-        uptime: "99.99% Guaranteed"
+        file: "SMB Website Package",
+        status: "READY TO DISCUSS",
+        speed: "Fast Loading",
+        uptime: "Easy Contact"
       }
     },
     about: {
-      tag: "WHY US",
-      title: "Not Your Typical Agency. We Are Your Execution Partner.",
-      storyHeading: "We blend modern aesthetic design with clean code engineering.",
-      storyBody1: "Nexus Labs is built for ambitious teams who want world-class digital products without bureaucracy. We don't just write code; we make sure your product stands out and delivers measurable impact.",
-      storyBody2: "Our core focus is simple: rapid execution, 2026 modern design, and high-speed performance.",
+      tag: "ABOUT US",
+      title: "We build simple, useful, and professional websites for growing businesses.",
+      storyHeading: "A good business website should look credible and make it easy for customers to take action.",
+      storyBody1: "We help business owners organize the essentials: business profile, products or services, pricing, location, WhatsApp contact, and clear calls to action. The result is a professional website that is ready for daily promotion.",
+      storyBody2: "Our process is clear, practical, and focused on making your business easier to understand.",
       features: [
         {
-          title: "Rapid Execution",
-          desc: "Structured weekly sprints. Ship 40% faster without sacrificing code quality.",
-          highlight: "Speedy Release"
+          title: "Clear Writing",
+          desc: "We write website content in simple language that customers can understand quickly.",
+          highlight: "Clear"
         },
         {
-          title: "Scalable Architecture",
-          desc: "Engineered to handle millions of concurrent users without lag or downtime.",
-          highlight: "High Capacity"
+          title: "Professional Look",
+          desc: "Clean layouts that work well on phones and laptops so your business feels more trustworthy.",
+          highlight: "Neat"
         },
         {
-          title: "Top Speed & SEO",
-          desc: "Sub-second load times with 95+ Core Web Vitals score for Google.",
-          highlight: "Super Fast"
+          title: "WhatsApp Ready",
+          desc: "Visitors can ask questions, order, or consult through visible WhatsApp buttons.",
+          highlight: "Practical"
         },
         {
-          title: "2026 Modern Vibe",
-          desc: "Aesthetic, intuitive interfaces that build instant trust within 3 seconds.",
-          highlight: "Modern Vibe"
+          title: "Promotion Ready",
+          desc: "Use your website in Instagram bio, Google Business Profile, brochures, business cards, and online ads.",
+          highlight: "Promote"
         },
         {
-          title: "Enterprise Security",
-          desc: "End-to-end encryption and ISO compliant security standards.",
-          highlight: "Safe & Secure"
+          title: "Guided From Start",
+          desc: "No complete content yet? We help plan the page structure and basic website needs.",
+          highlight: "Guided"
         }
       ]
     },
     services: {
-      tag: "WHAT WE DO",
-      title: "All-in-One Hassle-Free Services.",
-      subtitle: "Everything your digital business needs, crafted with modern visual standards.",
+      tag: "OUR SERVICES",
+      title: "Website packages for real business needs.",
+      subtitle: "From company profiles and product catalogs to promotion landing pages, WhatsApp contact, and basic optimization.",
       bento: {
         web: {
-          badge: "POPULAR CHOICE",
-          title: "Blazing Web & Web Apps",
-          desc: "Modern web applications built with React, Next.js, and TypeScript that are fast and ultra-responsive."
+          badge: "POPULAR",
+          title: "Business Profile Website",
+          desc: "A complete website with profile, services, advantages, testimonials, location, and WhatsApp contact."
         },
         mobile: {
-          badge: "CROSS-PLATFORM",
-          title: "iOS & Android Mobile Apps",
-          desc: "Smooth native mobile apps that your users will love opening every single day."
+          badge: "CATALOG",
+          title: "Product and Service Catalog",
+          desc: "Show products, menus, service packages, or portfolios in a layout that is easy to browse on mobile."
         },
         design: {
-          badge: "AESTHETIC UI",
-          title: "UI/UX & Design Systems",
-          desc: "Luxury visual interfaces with slick micro-interactions that captivate your audience."
+          badge: "BRAND DESIGN",
+          title: "Clean Page Design",
+          desc: "Website design matched to your business character so customers can read and trust it easily."
         },
         integration: {
-          badge: "ENTERPRISE",
-          title: "System Integration & Cloud APIs",
-          desc: "Seamlessly connecting your data, databases, and third-party tools into automated workflows."
+          badge: "QUICK RESPONSE",
+          title: "WhatsApp and Maps Integration",
+          desc: "Connect your website to WhatsApp, maps, email, and important links so customers can act immediately."
         },
         support: {
-          badge: "24/7 SUPPORT",
-          title: "Maintenance & Security Guard",
-          desc: "24/7 performance monitoring and automated security patches to keep your platform rock solid."
+          badge: "CARE",
+          title: "Website Maintenance",
+          desc: "Content updates, display checks, and small fixes to keep your website active and comfortable to use."
         }
       }
     },
     team: {
-      tag: "OUR CREW",
-      title: "The Minds Behind The Code & Design.",
-      subtitle: "Click 'View Portfolio' to preview each member's interactive portfolio inside a modal.",
-      viewPortfolio: "View Portfolio",
+      tag: "OUR TEAM",
+      title: "A focused team for clean and practical business websites.",
+      subtitle: "We combine design, content planning, and website development so business owners can start with confidence.",
+      viewPortfolio: "View Work Samples",
       modal: {
-        title: "Interactive Portfolio & Works",
-        livePreview: "Live Website Preview",
-        close: "Close Modal",
-        openExternal: "Open New Tab",
-        skillsTitle: "Core Expertise",
-        loading: "Loading portfolio..."
+        title: "Website Work Sample",
+        livePreview: "Website Preview",
+        close: "Close",
+        openExternal: "Open Website",
+        skillsTitle: "Skills",
+        loading: "Loading preview..."
       }
     },
     contact: {
-      tag: "LET'S TALK",
-      title: "Got a Project Idea? Let's Build It Together.",
-      subtitle: "Free consultation. Our team is ready to help you execute from scratch.",
+      tag: "CONTACT US",
+      title: "Want to build a website for your business?",
+      subtitle: "Tell us your business type and needs. We will suggest the most suitable website direction.",
       info: {
-        email: "hello@nexuslabs.dev",
-        phone: "+62 812 3456 7890",
-        address: "Jakarta Tech Center, 18th Fl, SCBD, Jakarta, Indonesia",
-        status: "Open For New Projects Q3 / Q4"
+        email: "hello@usahamajuweb.id",
+        phone: "08872235587",
+        address: "Business location point: -6.594711598344686, 106.74786909518572",
+        status: "Ready for SMB website consultation"
       },
       form: {
-        nameLabel: "Your Name",
-        namePlaceholder: "e.g. Gufron Nadhif",
-        emailLabel: "Your Email",
-        emailPlaceholder: "e.g. gufron@company.com",
-        serviceLabel: "Select Service",
+        nameLabel: "Name",
+        namePlaceholder: "e.g. Budi Santoso",
+        emailLabel: "Email",
+        emailPlaceholder: "e.g. name@email.com",
+        serviceLabel: "Website Need",
         budgetLabel: "Estimated Budget",
-        messageLabel: "Project Details",
-        messagePlaceholder: "Briefly describe your idea, timeline, or key features...",
-        submitBtn: "Send Inquiry",
-        submitting: "Sending...",
-        successMsg: "Awesome! We got your message and will get back to you shortly!"
+        messageLabel: "Tell Us About Your Business",
+        messagePlaceholder: "Example: I run a food business and need a website with menu, location, and WhatsApp button...",
+        submitBtn: "Send to WhatsApp",
+        submitting: "Preparing message...",
+        successMsg: "Your message is ready. We will continue the conversation through WhatsApp."
       }
     },
     footer: {
-      tagline: "Building high-speed digital products with modern visual standards.",
-      newsletterTitle: "Get 2026 Tech & Design Insights",
-      newsletterDesc: "Curated updates on UI/UX trends and web technologies delivered to your inbox.",
-      newsletterPlaceholder: "Enter your email...",
-      subscribeBtn: "Subscribe",
-      quickLinks: "Quick Links",
+      tagline: "Professional websites for shops, services, food businesses, and growing companies.",
+      newsletterTitle: "Need guidance before building a website?",
+      newsletterDesc: "Enter your email to receive early suggestions about business websites and digital promotion needs.",
+      newsletterPlaceholder: "Your email...",
+      subscribeBtn: "Send",
+      quickLinks: "Menu",
       services: "Services",
-      legal: "Privacy • Terms",
-      copyright: "© 2026 Nexus Digital Labs. All rights reserved."
+      legal: "Privacy Policy - Terms",
+      copyright: "2026 UsahaMaju Web. All rights reserved."
     }
   }
 };

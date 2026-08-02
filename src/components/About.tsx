@@ -7,10 +7,10 @@ import { translations } from '../data/translations';
 
 const featureIcons = [
   <Zap className="w-6 h-6 text-amber-500" />,
-  <Layers className="w-6 h-6 text-blue-500" />,
+  <Layers className="w-6 h-6 text-emerald-500" />,
   <Search className="w-6 h-6 text-emerald-500" />,
-  <Sparkles className="w-6 h-6 text-cyan-500" />,
-  <ShieldCheck className="w-6 h-6 text-purple-500" />,
+  <Sparkles className="w-6 h-6 text-green-500" />,
+  <ShieldCheck className="w-6 h-6 text-lime-600" />,
 ];
 
 export const About: React.FC = () => {
@@ -30,8 +30,8 @@ export const About: React.FC = () => {
         <div className="flex justify-center mb-6">
           <span className={`px-4 py-1.5 rounded-full font-mono text-xs font-bold uppercase tracking-widest border ${
             theme === 'dark'
-              ? 'bg-blue-500/10 text-blue-400 border-blue-500/20'
-              : 'bg-blue-50 text-blue-600 border-blue-200'
+              ? 'bg-emerald-400/10 text-emerald-300 border-emerald-400/20'
+              : 'bg-emerald-50 text-emerald-700 border-emerald-200'
           }`}>
             {t.tag}
           </span>
@@ -67,8 +67,8 @@ export const About: React.FC = () => {
               transition={{ duration: 0.4, delay: index * 0.08 }}
               className={`p-7 rounded-3xl border transition-all duration-300 shadow-lg flex flex-col justify-between hover:-translate-y-1 ${
                 theme === 'dark'
-                  ? 'glass-card bg-slate-900/85 border-white/10 hover:border-blue-500/40 text-white'
-                  : 'bg-white border-slate-200 hover:border-blue-500/40 text-slate-900 shadow-slate-200/40'
+                  ? 'glass-card bg-slate-900/85 border-white/10 hover:border-emerald-400/40 text-white'
+                  : 'bg-white border-emerald-100 hover:border-emerald-300 text-slate-900 shadow-emerald-100/50'
               }`}
             >
               <div>
@@ -83,8 +83,8 @@ export const About: React.FC = () => {
 
                   <span className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-bold border ${
                     theme === 'dark'
-                      ? 'bg-blue-500/10 text-blue-400 border-blue-500/20'
-                      : 'bg-blue-50 text-blue-600 border-blue-200'
+                      ? 'bg-emerald-400/10 text-emerald-300 border-emerald-400/20'
+                      : 'bg-emerald-50 text-emerald-700 border-emerald-200'
                   }`}>
                     {feature.highlight}
                   </span>

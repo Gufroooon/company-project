@@ -34,7 +34,7 @@ export const Hero: React.FC = () => {
         }}
         transition={{ type: 'spring', stiffness: 50, damping: 20 }}
         className={`absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] h-[650px] rounded-full blur-[140px] pointer-events-none ${
-          theme === 'dark' ? 'bg-blue-600/20 opacity-100' : 'bg-blue-500/15 opacity-80'
+          theme === 'dark' ? 'bg-emerald-400/20 opacity-100' : 'bg-emerald-300/25 opacity-80'
         }`}
       />
 
@@ -51,12 +51,12 @@ export const Hero: React.FC = () => {
             {/* Status Badge */}
             <div className={`inline-flex items-center space-x-2.5 px-4 py-2 rounded-full text-xs font-mono font-bold tracking-wider uppercase border ${
               theme === 'dark'
-                ? 'bg-blue-500/10 text-blue-400 border-blue-500/30'
-                : 'bg-blue-50 text-blue-600 border-blue-200 shadow-sm'
+                ? 'bg-emerald-400/10 text-emerald-300 border-emerald-400/30'
+                : 'bg-emerald-50 text-emerald-700 border-emerald-200 shadow-sm'
             }`}>
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-300 opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
               </span>
               <span>{t.badge}</span>
             </div>
@@ -65,11 +65,11 @@ export const Hero: React.FC = () => {
             <h1 className="font-heading font-extrabold text-4xl sm:text-6xl lg:text-7xl tracking-tight leading-[1.08] text-slate-900 dark:text-white">
               {language === 'id' ? (
                 <>
-                  Kami Bikin <span className="bg-gradient-to-r from-blue-600 via-cyan-500 to-indigo-600 bg-clip-text text-transparent">Produk Digital</span> Yang Beneran Majuin Bisnis.
+                  Website profesional untuk <span className="bg-gradient-to-r from-emerald-600 via-green-400 to-lime-500 bg-clip-text text-transparent">usaha yang ingin dipercaya</span> pelanggan.
                 </>
               ) : (
                 <>
-                  We Build <span className="bg-gradient-to-r from-blue-600 via-cyan-500 to-indigo-600 bg-clip-text text-transparent">Digital Products</span> That Drive Real Growth.
+                  Professional websites that help <span className="bg-gradient-to-r from-emerald-600 via-green-400 to-lime-500 bg-clip-text text-transparent">customers trust</span> your business.
                 </>
               )}
             </h1>
@@ -83,7 +83,7 @@ export const Hero: React.FC = () => {
             <div className="flex flex-wrap items-center gap-4 pt-2 w-full sm:w-auto">
               <a
                 href="#contact"
-                className="group relative inline-flex items-center justify-center space-x-3 px-8 py-4 bg-blue-600 hover:bg-blue-500 text-white font-heading font-bold text-base rounded-2xl shadow-xl shadow-blue-600/30 hover:shadow-blue-500/50 transition-all duration-300 hover:-translate-y-0.5 border border-blue-400/40 overflow-hidden"
+                className="group relative inline-flex items-center justify-center space-x-3 px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-white font-heading font-bold text-base rounded-2xl shadow-xl shadow-emerald-300/40 hover:shadow-emerald-300/60 transition-all duration-300 hover:-translate-y-0.5 border border-emerald-300/60 overflow-hidden"
               >
                 <span className="relative z-10">{t.ctaPrimary}</span>
                 <ArrowRight className="w-5 h-5 relative z-10 group-hover:translate-x-1 transition-transform" />
@@ -94,7 +94,7 @@ export const Hero: React.FC = () => {
                 className={`inline-flex items-center justify-center space-x-2 px-7 py-4 glass-card font-heading font-semibold text-base rounded-2xl transition-all duration-300 ${
                   theme === 'dark'
                     ? 'hover:bg-slate-800/80 text-slate-200 border-white/15'
-                    : 'hover:bg-slate-100 text-slate-800 border-slate-200 shadow-sm'
+                    : 'hover:bg-emerald-50 text-slate-800 border-emerald-100 shadow-sm'
                 }`}
               >
                 <span>{t.ctaSecondary}</span>
@@ -105,7 +105,7 @@ export const Hero: React.FC = () => {
             <div className="pt-8 border-t border-slate-200 dark:border-slate-800 grid grid-cols-2 sm:grid-cols-4 gap-6 w-full">
               <div>
                 <div className="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white tracking-tight">
-                  50<span className="text-blue-600">.</span>
+                  80<span className="text-emerald-500">+</span>
                 </div>
                 <div className="text-xs text-slate-500 dark:text-slate-400 font-medium mt-1">
                   {t.stats.projects}
@@ -114,7 +114,7 @@ export const Hero: React.FC = () => {
 
               <div>
                 <div className="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white tracking-tight">
-                  20<span className="text-cyan-500">+</span>
+                  30<span className="text-green-400">+</span>
                 </div>
                 <div className="text-xs text-slate-500 dark:text-slate-400 font-medium mt-1">
                   {t.stats.clients}
@@ -123,7 +123,7 @@ export const Hero: React.FC = () => {
 
               <div>
                 <div className="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white tracking-tight">
-                  99<span className="text-emerald-500">%</span>
+                  100<span className="text-emerald-500">%</span>
                 </div>
                 <div className="text-xs text-slate-500 dark:text-slate-400 font-medium mt-1">
                   {t.stats.satisfaction}
@@ -132,7 +132,7 @@ export const Hero: React.FC = () => {
 
               <div>
                 <div className="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white tracking-tight">
-                  5<span className="text-blue-500">+</span>
+                  7<span className="text-lime-500">+</span>
                 </div>
                 <div className="text-xs text-slate-500 dark:text-slate-400 font-medium mt-1">
                   {t.stats.experience}
@@ -141,7 +141,7 @@ export const Hero: React.FC = () => {
             </div>
           </motion.div>
 
-          {/* RIGHT COLUMN: Studio Interactive Preview Card */}
+          {/* RIGHT COLUMN: Business Website Preview Card */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -153,7 +153,7 @@ export const Hero: React.FC = () => {
             className="lg:col-span-5 relative flex justify-center items-center"
           >
             {/* Outer Glow */}
-            <div className="absolute -inset-4 bg-gradient-to-tr from-blue-600/20 via-cyan-400/20 to-purple-600/20 rounded-3xl blur-2xl opacity-60 animate-pulse-glow" />
+            <div className="absolute -inset-4 bg-gradient-to-tr from-emerald-300/30 via-lime-200/30 to-green-200/30 rounded-3xl blur-2xl opacity-60 animate-pulse-glow" />
 
             {/* Code Card Window */}
             <div className={`relative w-full glass-card border rounded-3xl shadow-2xl p-6 transition-colors ${
@@ -168,7 +168,7 @@ export const Hero: React.FC = () => {
                   <div className="w-3 h-3 rounded-full bg-amber-500/80" />
                   <div className="w-3 h-3 rounded-full bg-emerald-500/80" />
                   <span className="ml-2 font-mono text-xs text-slate-400 flex items-center">
-                    <Code2 className="w-3.5 h-3.5 mr-1.5 text-blue-400" />
+                    <Code2 className="w-3.5 h-3.5 mr-1.5 text-emerald-300" />
                     {t.codePreview.file}
                   </span>
                 </div>
@@ -177,26 +177,38 @@ export const Hero: React.FC = () => {
                 </span>
               </div>
 
-              {/* Code Snippet Display */}
-              <pre className="font-mono text-xs sm:text-sm text-slate-300 leading-relaxed overflow-x-auto space-y-1">
-                <code>
-                  <span className="text-purple-400">export const</span> <span className="text-blue-400">createDigitalEngine</span> = () {'=>'} {'{'}
-                  {'\n'}  <span className="text-purple-400">const</span> stack = [<span className="text-emerald-300">'React'</span>, <span className="text-emerald-300">'TypeScript'</span>, <span className="text-emerald-300">'Next.js'</span>];
-                  {'\n'}  <span className="text-purple-400">return</span> {'{'}
-                  {'\n'}    architecture: <span className="text-cyan-300">'Awwwards-Grade'</span>,
-                  {'\n'}    performance: <span className="text-cyan-300">'Core Web Vitals 100'</span>,
-                  {'\n'}    speed: <span className="text-cyan-300">'Sub-second Load'</span>
-                  {'\n'}  {'}'};
-                  {'\n'}{'}'};
-                </code>
-              </pre>
+              {/* Business Package Summary */}
+              <div className="space-y-4">
+                <div>
+                  <p className="text-xs font-mono text-emerald-300 uppercase font-bold mb-2">
+                    {language === 'id' ? 'Yang pelanggan lihat' : 'What customers see'}
+                  </p>
+                  <h3 className="font-heading font-extrabold text-2xl text-white leading-tight">
+                    {language === 'id' ? 'Profil usaha, katalog, lokasi, dan tombol WhatsApp dalam satu website.' : 'Business profile, catalog, location, and WhatsApp button in one website.'}
+                  </h3>
+                </div>
+
+                <div className="grid grid-cols-1 gap-2.5 text-sm">
+                  {[
+                    language === 'id' ? 'Halaman mudah dibaca dari HP' : 'Easy to read on mobile',
+                    language === 'id' ? 'Produk atau layanan tersusun rapi' : 'Products or services arranged clearly',
+                    language === 'id' ? 'Tombol WhatsApp untuk order cepat' : 'WhatsApp button for quick orders',
+                    language === 'id' ? 'Maps agar lokasi mudah ditemukan' : 'Maps so your location is easy to find'
+                  ].map((item) => (
+                    <div key={item} className="flex items-center space-x-2 rounded-xl border border-white/5 bg-slate-950/60 p-3">
+                      <CheckCircle2 className="h-4 w-4 flex-shrink-0 text-emerald-300" />
+                      <span className="text-slate-200">{item}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
 
               {/* Execution Metrics */}
               <div className="mt-6 pt-4 border-t border-white/10 grid grid-cols-2 gap-3 text-xs font-mono">
                 <div className="flex items-center space-x-2 bg-slate-950/70 p-2.5 rounded-xl border border-white/5">
-                  <Zap className="w-4 h-4 text-cyan-400 flex-shrink-0" />
+                  <Zap className="w-4 h-4 text-lime-300 flex-shrink-0" />
                   <div>
-                    <div className="text-[10px] text-slate-400">RESPONSE SPEED</div>
+                    <div className="text-[10px] text-slate-400">{language === 'id' ? 'PERFORMA' : 'PERFORMANCE'}</div>
                     <div className="text-white font-bold">{t.codePreview.speed}</div>
                   </div>
                 </div>
@@ -204,7 +216,7 @@ export const Hero: React.FC = () => {
                 <div className="flex items-center space-x-2 bg-slate-950/70 p-2.5 rounded-xl border border-white/5">
                   <ShieldCheck className="w-4 h-4 text-emerald-400 flex-shrink-0" />
                   <div>
-                    <div className="text-[10px] text-slate-400">RELIABILITY</div>
+                    <div className="text-[10px] text-slate-400">{language === 'id' ? 'KONTAK' : 'CONTACT'}</div>
                     <div className="text-white font-bold">{t.codePreview.uptime}</div>
                   </div>
                 </div>
@@ -221,12 +233,12 @@ export const Hero: React.FC = () => {
                   : 'bg-white border-slate-200 text-slate-900 shadow-slate-200/50'
               }`}
             >
-              <div className="w-9 h-9 rounded-xl bg-blue-500/20 border border-blue-500/40 flex items-center justify-center text-blue-500">
+              <div className="w-9 h-9 rounded-xl bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emerald-600">
                 <CheckCircle2 className="w-5 h-5" />
               </div>
               <div>
-                <div className="text-xs font-bold">2026 Ready</div>
-                <div className="text-[10px] text-slate-400">Aesthetic Vibe</div>
+                <div className="text-xs font-bold">{language === 'id' ? 'Siap Promosi' : 'Promotion Ready'}</div>
+                <div className="text-[10px] text-slate-400">{language === 'id' ? 'Bio IG, brosur, iklan' : 'Bio, brochure, ads'}</div>
               </div>
             </motion.div>
 
@@ -240,12 +252,12 @@ export const Hero: React.FC = () => {
                   : 'bg-white border-slate-200 text-slate-900 shadow-slate-200/50'
               }`}
             >
-              <div className="w-9 h-9 rounded-xl bg-cyan-500/20 border border-cyan-500/40 flex items-center justify-center text-cyan-500">
+              <div className="w-9 h-9 rounded-xl bg-lime-100 border border-lime-300 flex items-center justify-center text-lime-700">
                 <Layers className="w-5 h-5" />
               </div>
               <div>
-                <div className="text-xs font-bold">Design Systems</div>
-                <div className="text-[10px] text-emerald-500">React + TS Stack</div>
+                <div className="text-xs font-bold">{language === 'id' ? 'Mudah Dihubungi' : 'Easy Contact'}</div>
+                <div className="text-[10px] text-emerald-500">WhatsApp + Maps</div>
               </div>
             </motion.div>
           </motion.div>
