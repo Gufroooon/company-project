@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Globe, Menu, X, ArrowUpRight, Sparkles } from 'lucide-react';
+import { Globe, Menu, X, ArrowUpRight } from 'lucide-react';
 import diataskertasImg from '../assets/diataskertas.jpeg';
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../data/translations';

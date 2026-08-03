@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Sparkles, ArrowUp, Send, Check } from 'lucide-react';
+import React from 'react';
+import { ArrowUp } from 'lucide-react';
 import diataskertasImg from '../assets/diataskertas.jpeg';
 import { FaGithub, FaLinkedin, FaTwitter } from 'react-icons/fa';
 import { useLanguage } from '../context/LanguageContext';
@@ -8,18 +8,6 @@ import { translations } from '../data/translations';
 export const Footer: React.FC = () => {
   const { language } = useLanguage();
   const t = translations[language].footer;
-
-  const [newsletterEmail, setNewsletterEmail] = useState('');
-  const [subscribed, setSubscribed] = useState(false);
-
-  const handleSubscribe = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (newsletterEmail) {
-      setSubscribed(true);
-      setTimeout(() => setSubscribed(false), 4000);
-      setNewsletterEmail('');
-    }
-  };
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });

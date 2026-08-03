@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Globe, Smartphone, Layout, Cpu, ShieldCheck, ArrowUpRight, Megaphone } from 'lucide-react';
+import { Globe, Smartphone, Layout, Cpu, ShieldCheck, Megaphone } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { SERVICES_DATA } from '../data/mockData';
 import { translations } from '../data/translations';

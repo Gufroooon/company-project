@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Globe, ExternalLink } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import { FaGithub, FaLinkedin, FaInstagram } from 'react-icons/fa';
 import { useLanguage } from '../context/LanguageContext';
 import type { TeamMember } from '../types';
@@ -80,11 +80,6 @@ export const Team: React.FC = () => {
 
   const [selectedMember, setSelectedMember] = useState<TeamMember | null>(null);
   const [modalOpen, setModalOpen] = useState(false);
-
-  const handleOpenPortfolio = (member: TeamMember) => {
-    setSelectedMember(member);
-    setModalOpen(true);
-  };
 
   const handleCloseModal = () => {
     setModalOpen(false);

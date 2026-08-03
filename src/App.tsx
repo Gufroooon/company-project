@@ -1,5 +1,5 @@
 import { LanguageProvider } from './context/LanguageContext';
-import { ThemeProvider, useTheme } from './context/ThemeContext';
+import { ThemeProvider } from './context/ThemeContext';
 import { BackgroundEffects } from './components/BackgroundEffects';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
@@ -10,8 +10,6 @@ import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 
 function MainContent() {
-  const { theme } = useTheme();
-
   return (
     <div className="relative min-h-screen transition-colors duration-300 overflow-x-hidden bg-white text-slate-900 selection:bg-emerald-300 selection:text-emerald-950">
       {/* Ambient Background Grid & Noise */}
