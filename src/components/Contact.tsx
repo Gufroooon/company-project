@@ -123,7 +123,7 @@ export const Contact: React.FC = () => {
             className="lg:col-span-5 space-y-6 w-full"
           >
             {/* Status Availability */}
-            <div className="p-5 sm:p-6 rounded-3xl border flex items-center space-x-4 w-full bg-emerald-50 border-emerald-200 text-emerald-950">
+            {/* <div className="p-5 sm:p-6 rounded-3xl border flex items-center space-x-4 w-full bg-emerald-50 border-emerald-200 text-emerald-950">
               <span className="relative flex h-3 w-3 flex-shrink-0">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
@@ -132,7 +132,7 @@ export const Contact: React.FC = () => {
                 <div className="text-xs font-mono text-emerald-600 font-bold uppercase">AVAILABILITY STATUS</div>
                 <div className="text-sm font-semibold text-slate-800 truncate">{t.info.status}</div>
               </div>
-            </div>
+            </div> */}
 
             {/* Direct Contact Cards */}
             <div className="space-y-4 w-full">
@@ -161,14 +161,14 @@ export const Contact: React.FC = () => {
               </div>
 
               <div className="overflow-hidden rounded-3xl border transition-colors w-full bg-white border-slate-200 text-slate-900 shadow-slate-200/40 shadow-lg">
-                <div className="p-5 sm:p-6 flex items-start space-x-4">
+                <div className="p-5 sm:p-6 flex items-start space-x-4 bg-gradient-to-br from-emerald-50 via-white to-lime-50">
                   <div className="w-12 h-12 rounded-2xl bg-lime-100 border border-lime-300 flex items-center justify-center text-lime-700 flex-shrink-0">
                     <MapPin className="w-6 h-6" />
                   </div>
                   <div className="min-w-0 flex-1">
                     <div className="text-xs font-mono text-slate-400 uppercase font-bold">{language === 'id' ? 'LOKASI USAHA' : 'BUSINESS LOCATION'}</div>
-                    <div className="text-xs sm:text-sm font-semibold text-slate-700 break-words">
-                      {t.info.address}
+                    <div className="text-sm sm:text-base font-semibold text-slate-900">
+                      {language === 'id' ? 'Diatas Kertas Web' : 'Diatas Kertas Web'}
                     </div>
                   </div>
                 </div>

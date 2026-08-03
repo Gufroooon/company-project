@@ -114,7 +114,7 @@ export const translations = {
       info: {
         email: "hello@usahamajuweb.id",
         phone: "08872235587",
-        address: "Titik lokasi usaha: -6.594711598344686, 106.74786909518572",
+        address: "Kota Depok, Jawa Barat • Lokasi dapat dikonfirmasi lebih lanjut saat konsultasi",
         status: "Siap menerima konsultasi website UMKM"
       },
       form: {
@@ -258,7 +258,7 @@ export const translations = {
       info: {
         email: "hello@usahamajuweb.id",
         phone: "08872235587",
-        address: "Business location point: -6.594711598344686, 106.74786909518572",
+        address: "Depok, West Java • Location details can be confirmed during consultation",
         status: "Ready for SMB website consultation"
       },
       form: {
