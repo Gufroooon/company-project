@@ -38,7 +38,7 @@ export const Footer: React.FC = () => {
             </p>
 
             {/* Social Icons */}
-            <div className="flex items-center space-x-3 pt-2">
+            {/* <div className="flex items-center space-x-3 pt-2">
               <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="p-2.5 rounded-xl border bg-emerald-50 text-slate-600 hover:text-white hover:bg-emerald-500 border-emerald-100 transition-colors" aria-label="GitHub">
                 <FaGithub className="w-4 h-4" />
               </a>
@@ -48,7 +48,7 @@ export const Footer: React.FC = () => {
               <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="p-2.5 rounded-xl border bg-emerald-50 text-slate-600 hover:text-white hover:bg-emerald-500 border-emerald-100 transition-colors" aria-label="Twitter">
                 <FaTwitter className="w-4 h-4" />
               </a>
-            </div>
+            </div> */}
           </div>
 
           {/* Quick Nav Links */}
