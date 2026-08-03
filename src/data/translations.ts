@@ -112,7 +112,7 @@ export const translations = {
       title: "Ingin membuat website untuk usaha Anda?",
       subtitle: "Ceritakan jenis usaha dan kebutuhan Anda. Kami akan bantu sarankan bentuk website yang paling sesuai.",
       info: {
-        email: "hello@usahamajuweb.id",
+        email: "diasker2026@gmail.com",
         phone: "08872235587",
         address: "Kota Depok, Jawa Barat • Lokasi dapat dikonfirmasi lebih lanjut saat konsultasi",
         status: "Siap menerima konsultasi website UMKM"
@@ -256,7 +256,7 @@ export const translations = {
       title: "Want to build a website for your business?",
       subtitle: "Tell us your business type and needs. We will suggest the most suitable website direction.",
       info: {
-        email: "hello@usahamajuweb.id",
+        email: "diasker2026@gmail.com",
         phone: "08872235587",
         address: "Depok, West Java • Location details can be confirmed during consultation",
         status: "Ready for SMB website consultation"
