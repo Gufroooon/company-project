@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Send, CheckCircle2, Clock, ShieldCheck } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { useLanguage } from '../context/LanguageContext';
-import { useTheme } from '../context/ThemeContext';
 import { translations } from '../data/translations';
 
 // Nomor WhatsApp tujuan (format internasional, tanpa + / spasi)
@@ -32,7 +31,6 @@ const BUDGET_LABELS: Record<string, string> = {
 
 export const Contact: React.FC = () => {
   const { language } = useLanguage();
-  const { theme } = useTheme();
   const t = translations[language].contact;
 
   // Manual (uncontrolled) refs — React tidak ikut campur setiap kali ketik,
@@ -60,7 +58,7 @@ export const Contact: React.FC = () => {
 
     // Susun pesan WhatsApp dari isian form
     const waMessage =
-      `Halo admin UsahaMaju Web, saya ingin konsultasi pembuatan website usaha.\n\n` +
+      `Halo admin Diatas Kertas Web, saya ingin konsultasi pembuatan website usaha.\n\n` +
       `Nama: ${formData.name}\n` +
       `Email: ${formData.email}\n` +
       `Layanan: ${SERVICE_LABELS[formData.service] || formData.service}\n` +
@@ -95,28 +93,20 @@ export const Contact: React.FC = () => {
   };
 
   return (
-    <section id="contact" className={`py-16 sm:py-24 relative border-t transition-colors overflow-hidden ${
-      theme === 'dark'
-        ? 'bg-slate-950/90 border-white/5'
-        : 'bg-slate-50 border-slate-200'
-    }`}>
+    <section id="contact" className="py-16 sm:py-24 relative border-t transition-colors overflow-hidden bg-emerald-50 border-emerald-100">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
         
         {/* Header */}
         <div className="flex flex-col items-center text-center mb-12 sm:mb-16 space-y-4">
-          <span className={`px-4 py-1.5 rounded-full font-mono text-xs font-bold uppercase tracking-widest border ${
-            theme === 'dark'
-              ? 'bg-emerald-400/10 text-emerald-300 border-emerald-400/20'
-              : 'bg-emerald-50 text-emerald-700 border-emerald-200'
-          }`}>
+          <span className="px-4 py-1.5 rounded-full font-mono text-xs font-bold uppercase tracking-widest border bg-emerald-50 text-emerald-700 border-emerald-100">
             {t.tag}
           </span>
           
-          <h2 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl text-slate-900 dark:text-white tracking-tight max-w-3xl">
+          <h2 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl text-slate-700 tracking-tight max-w-3xl">
             {t.title}
           </h2>
 
-          <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed px-2 sm:px-0">
+          <p className="text-slate-600 text-base sm:text-lg max-w-2xl leading-relaxed px-2 sm:px-0">
             {t.subtitle}
           </p>
         </div>
@@ -133,72 +123,56 @@ export const Contact: React.FC = () => {
             className="lg:col-span-5 space-y-6 w-full"
           >
             {/* Status Availability */}
-            <div className={`p-5 sm:p-6 rounded-3xl border flex items-center space-x-4 w-full ${
-              theme === 'dark'
-                ? 'glass-card border-emerald-500/30 bg-emerald-500/10'
-                : 'bg-emerald-50 border-emerald-200 text-emerald-950'
-            }`}>
+            <div className="p-5 sm:p-6 rounded-3xl border flex items-center space-x-4 w-full bg-emerald-50 border-emerald-200 text-emerald-950">
               <span className="relative flex h-3 w-3 flex-shrink-0">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
               </span>
               <div className="min-w-0">
-                <div className="text-xs font-mono text-emerald-600 dark:text-emerald-400 font-bold uppercase">AVAILABILITY STATUS</div>
-                <div className="text-sm font-semibold text-slate-800 dark:text-slate-200 truncate">{t.info.status}</div>
+                <div className="text-xs font-mono text-emerald-600 font-bold uppercase">AVAILABILITY STATUS</div>
+                <div className="text-sm font-semibold text-slate-800 truncate">{t.info.status}</div>
               </div>
             </div>
 
             {/* Direct Contact Cards */}
             <div className="space-y-4 w-full">
-              <div className={`p-5 sm:p-6 rounded-3xl border flex items-center space-x-4 transition-colors w-full ${
-                theme === 'dark'
-                  ? 'glass-card bg-slate-900/80 border-white/10 text-white'
-                  : 'bg-white border-slate-200 text-slate-900 shadow-slate-200/40 shadow-lg'
-              }`}>
+              <div className="p-5 sm:p-6 rounded-3xl border flex items-center space-x-4 transition-colors w-full bg-white border-slate-200 text-slate-900 shadow-slate-200/40 shadow-lg">
                 <div className="w-12 h-12 rounded-2xl bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emerald-600 flex-shrink-0">
                   <Mail className="w-6 h-6" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="text-xs font-mono text-slate-400 uppercase font-bold">EMAIL</div>
-                  <a href={`mailto:${t.info.email}`} className="text-sm sm:text-base font-bold text-slate-900 dark:text-white hover:text-emerald-500 transition-colors block truncate">
+                  <a href={`mailto:${t.info.email}`} className="text-sm sm:text-base font-bold text-slate-900 hover:text-emerald-500 transition-colors block truncate">
                     {t.info.email}
                   </a>
                 </div>
               </div>
 
-              <div className={`p-5 sm:p-6 rounded-3xl border flex items-center space-x-4 transition-colors w-full ${
-                theme === 'dark'
-                  ? 'glass-card bg-slate-900/80 border-white/10 text-white'
-                  : 'bg-white border-slate-200 text-slate-900 shadow-slate-200/40 shadow-lg'
-              }`}>
+              <div className="p-5 sm:p-6 rounded-3xl border flex items-center space-x-4 transition-colors w-full bg-white border-slate-200 text-slate-900 shadow-slate-200/40 shadow-lg">
                 <div className="w-12 h-12 rounded-2xl bg-green-100 border border-green-300 flex items-center justify-center text-green-600 flex-shrink-0">
                   <Phone className="w-6 h-6" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="text-xs font-mono text-slate-400 uppercase font-bold">WHATSAPP</div>
-                  <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer" className="text-sm sm:text-base font-bold text-slate-900 dark:text-white hover:text-green-500 transition-colors block truncate">
+                  <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer" className="text-sm sm:text-base font-bold text-slate-900 hover:text-green-500 transition-colors block truncate">
                     {DISPLAY_WHATSAPP_NUMBER}
                   </a>
                 </div>
               </div>
 
-              <div className={`overflow-hidden rounded-3xl border transition-colors w-full ${
-                theme === 'dark'
-                  ? 'glass-card bg-slate-900/80 border-white/10 text-white'
-                  : 'bg-white border-slate-200 text-slate-900 shadow-slate-200/40 shadow-lg'
-              }`}>
+              <div className="overflow-hidden rounded-3xl border transition-colors w-full bg-white border-slate-200 text-slate-900 shadow-slate-200/40 shadow-lg">
                 <div className="p-5 sm:p-6 flex items-start space-x-4">
                   <div className="w-12 h-12 rounded-2xl bg-lime-100 border border-lime-300 flex items-center justify-center text-lime-700 flex-shrink-0">
                     <MapPin className="w-6 h-6" />
                   </div>
                   <div className="min-w-0 flex-1">
                     <div className="text-xs font-mono text-slate-400 uppercase font-bold">{language === 'id' ? 'LOKASI USAHA' : 'BUSINESS LOCATION'}</div>
-                    <div className="text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 break-words">
+                    <div className="text-xs sm:text-sm font-semibold text-slate-700 break-words">
                       {t.info.address}
                     </div>
                   </div>
                 </div>
-                <div className="relative h-64 w-full border-t border-slate-200 dark:border-white/10 bg-emerald-50">
+                <div className="relative h-64 w-full border-t border-slate-200 bg-emerald-50">
                   <iframe
                     title={language === 'id' ? 'Peta lokasi usaha' : 'Business location map'}
                     src={MAP_EMBED_URL}
@@ -211,7 +185,7 @@ export const Contact: React.FC = () => {
                   href={MAP_DIRECTIONS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold text-emerald-700 transition-colors hover:bg-emerald-50 dark:text-emerald-300 dark:hover:bg-emerald-400/10"
+                  className="flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold text-emerald-700 transition-colors hover:bg-emerald-50"
                 >
                   <MapPin className="h-4 w-4" />
                   <span>{language === 'id' ? 'Buka di Google Maps' : 'Open in Google Maps'}</span>
@@ -238,21 +212,17 @@ export const Contact: React.FC = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className={`p-6 sm:p-10 rounded-3xl border shadow-2xl relative lg:col-span-7 w-full ${
-              theme === 'dark'
-                ? 'glass-card bg-slate-900/90 border-white/15 text-white'
-                : 'bg-white border-slate-200 text-slate-900 shadow-slate-200/50'
-            }`}
+            className="p-6 sm:p-10 rounded-3xl border shadow-2xl relative lg:col-span-7 w-full bg-white border-slate-200 text-slate-900 shadow-slate-200/50"
           >
             {submitted ? (
               <div className="py-12 text-center space-y-6">
                 <div className="w-20 h-20 rounded-full bg-emerald-500/20 border-2 border-emerald-400 text-emerald-500 flex items-center justify-center mx-auto animate-bounce">
                   <CheckCircle2 className="w-10 h-10" />
                 </div>
-                <h3 className="font-heading font-extrabold text-2xl text-slate-900 dark:text-white">
+                <h3 className="font-heading font-extrabold text-2xl text-slate-900">
                   {language === 'id' ? 'Pesan Terkirim!' : 'Message Ready!'}
                 </h3>
-                <p className="text-slate-600 dark:text-slate-300 max-w-md mx-auto text-base">
+                <p className="text-slate-600 max-w-md mx-auto text-base">
                   {t.form.successMsg}
                 </p>
                 <button
@@ -267,7 +237,7 @@ export const Contact: React.FC = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 w-full">
                   {/* Name Input */}
                   <div className="w-full">
-                    <label className="block text-xs font-mono font-bold uppercase text-slate-700 dark:text-slate-300 mb-2">
+                    <label className="block text-xs font-mono font-bold uppercase text-slate-700 mb-2">
                       {t.form.nameLabel} *
                     </label>
                     <input
@@ -276,17 +246,13 @@ export const Contact: React.FC = () => {
                       ref={nameRef}
                       defaultValue=""
                       placeholder={t.form.namePlaceholder}
-                      className={`w-full px-4 py-3.5 rounded-2xl border transition-all text-sm focus:outline-none focus:border-emerald-400 ${
-                        theme === 'dark'
-                          ? 'bg-slate-950/80 border-white/10 text-white placeholder-slate-500'
-                          : 'bg-slate-50 border-slate-200 text-slate-900 placeholder-slate-400'
-                      }`}
+                      className="w-full px-4 py-3.5 rounded-2xl border transition-all text-sm focus:outline-none focus:border-emerald-400 bg-slate-50 border-slate-200 text-slate-900 placeholder-slate-400"
                     />
                   </div>
 
                   {/* Email Input */}
                   <div className="w-full">
-                    <label className="block text-xs font-mono font-bold uppercase text-slate-700 dark:text-slate-300 mb-2">
+                    <label className="block text-xs font-mono font-bold uppercase text-slate-700 mb-2">
                       {t.form.emailLabel} *
                     </label>
                     <input
@@ -295,29 +261,19 @@ export const Contact: React.FC = () => {
                       ref={emailRef}
                       defaultValue=""
                       placeholder={t.form.emailPlaceholder}
-                      className={`w-full px-4 py-3.5 rounded-2xl border transition-all text-sm focus:outline-none focus:border-emerald-400 ${
-                        theme === 'dark'
-                          ? 'bg-slate-950/80 border-white/10 text-white placeholder-slate-500'
-                          : 'bg-slate-50 border-slate-200 text-slate-900 placeholder-slate-400'
-                      }`}
-                    />
-                  </div>
+                          className="w-full px-4 py-3.5 rounded-2xl border transition-all text-sm focus:outline-none focus:border-emerald-400 bg-slate-50 border-slate-200 text-slate-900 placeholder-slate-400" />
+                    </div>
                 </div>
-
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 w-full">
                   {/* Service Selector */}
                   <div className="w-full">
-                    <label className="block text-xs font-mono font-bold uppercase text-slate-700 dark:text-slate-300 mb-2">
+                    <label className="block text-xs font-mono font-bold uppercase text-slate-700 mb-2">
                       {t.form.serviceLabel}
                     </label>
                     <select
                       ref={serviceRef}
                       defaultValue="web-dev"
-                      className={`w-full px-4 py-3.5 rounded-2xl border transition-all text-sm focus:outline-none focus:border-emerald-400 ${
-                        theme === 'dark'
-                          ? 'bg-slate-950/80 border-white/10 text-white'
-                          : 'bg-slate-50 border-slate-200 text-slate-900'
-                      }`}
+                      className="w-full px-4 py-3.5 rounded-2xl border transition-all text-sm focus:outline-none focus:border-emerald-400 bg-slate-50 border-slate-200 text-slate-900"
                     >
                       <option value="web-dev">{language === 'id' ? 'Website Profil Usaha' : 'Business Profile Website'}</option>
                       <option value="mobile-dev">{language === 'id' ? 'Katalog Produk/Jasa' : 'Product/Service Catalog'}</option>
@@ -328,17 +284,13 @@ export const Contact: React.FC = () => {
 
                   {/* Budget Selector */}
                   <div className="w-full">
-                    <label className="block text-xs font-mono font-bold uppercase text-slate-700 dark:text-slate-300 mb-2">
+                    <label className="block text-xs font-mono font-bold uppercase text-slate-700 mb-2">
                       {t.form.budgetLabel}
                     </label>
                     <select
                       ref={budgetRef}
                       defaultValue="300k - 500k"
-                      className={`w-full px-4 py-3.5 rounded-2xl border transition-all text-sm focus:outline-none focus:border-emerald-400 ${
-                        theme === 'dark'
-                          ? 'bg-slate-950/80 border-white/10 text-white'
-                          : 'bg-slate-50 border-slate-200 text-slate-900'
-                      }`}
+                      className="w-full px-4 py-3.5 rounded-2xl border transition-all text-sm focus:outline-none focus:border-emerald-400 bg-slate-50 border-slate-200 text-slate-900"
                     >
                       <option value="300k - 500k">300,000 - 500,000</option>
                       <option value="500k - 1500k">500,000 - 1,500,000</option>
@@ -350,7 +302,7 @@ export const Contact: React.FC = () => {
 
                 {/* Message Textarea */}
                 <div className="w-full">
-                  <label className="block text-xs font-mono font-bold uppercase text-slate-700 dark:text-slate-300 mb-2">
+                  <label className="block text-xs font-mono font-bold uppercase text-slate-700 mb-2">
                     {t.form.messageLabel} *
                   </label>
                   <textarea
@@ -359,11 +311,7 @@ export const Contact: React.FC = () => {
                     ref={messageRef}
                     defaultValue=""
                     placeholder={t.form.messagePlaceholder}
-                    className={`w-full px-4 py-3.5 rounded-2xl border transition-all text-sm resize-none focus:outline-none focus:border-emerald-400 ${
-                      theme === 'dark'
-                        ? 'bg-slate-950/80 border-white/10 text-white placeholder-slate-500'
-                        : 'bg-slate-50 border-slate-200 text-slate-900 placeholder-slate-400'
-                    }`}
+                    className="w-full px-4 py-3.5 rounded-2xl border transition-all text-sm resize-none focus:outline-none focus:border-emerald-400 bg-slate-50 border-slate-200 text-slate-900 placeholder-slate-400"
                   />
                 </div>
 

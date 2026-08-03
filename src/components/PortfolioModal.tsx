@@ -45,29 +45,19 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
   return (
     <AnimatePresence>
       <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 md:p-10">
-        {/* Dark Backdrop Overlay with Glass Blur */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          transition={{ duration: 0.25 }}
-          className="absolute inset-0 bg-slate-950/80 backdrop-blur-xl"
-          onClick={onClose}
-        />
-
-        {/* Modal Window Container */}
+        {/* Backdrop Overlay with Glass Blur */}
         <motion.div
           initial={{ opacity: 0, scale: 0.92, y: 20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.92, y: 20 }}
           transition={{ type: "spring", stiffness: 300, damping: 28 }}
-          className={`relative z-10 w-full flex flex-col glass-card border border-white/20 dark:border-slate-700/60 rounded-3xl shadow-2xl overflow-hidden bg-slate-900/95 text-slate-100 transition-all duration-300 ${
+          className={`relative z-10 w-full flex flex-col rounded-3xl shadow-2xl overflow-hidden bg-white text-slate-900 border border-emerald-100 transition-all duration-300 ${
             isFullscreen ? 'h-[96vh] max-w-[98vw]' : 'h-[85vh] max-w-6xl'
           }`}
           onClick={(e) => e.stopPropagation()}
         >
           {/* Modal Header Bar */}
-          <div className="flex items-center justify-between px-6 py-4 border-b border-white/10 dark:border-slate-800 bg-slate-900/80 backdrop-blur-md">
+          <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-white/90 backdrop-blur-md">
             {/* Member Profile Badge */}
             <div className="flex items-center space-x-4">
               <div className="relative">
@@ -96,7 +86,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
             {/* Header Controls */}
             <div className="flex items-center space-x-2 sm:space-x-3">
               {/* Tab Toggle (Interactive Frame vs Expertise Specs) */}
-              <div className="hidden md:flex bg-slate-800/80 p-1 rounded-xl border border-white/10">
+              <div className="hidden md:flex bg-emerald-50 p-1 rounded-xl border border-emerald-100">
                 <button
                   onClick={() => setActiveTab('iframe')}
                   className={`px-3 py-1 text-xs font-semibold rounded-lg transition-all flex items-center space-x-1.5 ${
@@ -127,7 +117,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
                 target="_blank"
                 rel="noopener noreferrer"
                 title={t.openExternal}
-                className="p-2 text-slate-400 hover:text-white hover:bg-slate-800 rounded-xl transition-colors border border-transparent hover:border-white/10"
+                className="p-2 text-slate-600 hover:text-emerald-900 hover:bg-emerald-100 rounded-xl transition-colors border border-transparent"
               >
                 <ExternalLink className="w-4 h-4" />
               </a>
@@ -135,7 +125,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
               {/* Fullscreen Expand Button */}
               <button
                 onClick={() => setIsFullscreen(!isFullscreen)}
-                className="hidden sm:flex p-2 text-slate-400 hover:text-white hover:bg-slate-800 rounded-xl transition-colors border border-transparent hover:border-white/10"
+                className="hidden sm:flex p-2 text-slate-700 hover:text-emerald-900 hover:bg-emerald-100 rounded-xl transition-colors border border-transparent"
                 title={isFullscreen ? "Restore size" : "Expand full"}
               >
                 {isFullscreen ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4" />}
@@ -144,7 +134,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
               {/* Close Button */}
               <button
                 onClick={onClose}
-                className="p-2 text-slate-400 hover:text-white hover:bg-red-500/20 hover:text-red-400 rounded-xl transition-colors border border-transparent hover:border-red-500/30"
+                className="p-2 text-slate-700 hover:text-red-600 hover:bg-red-100 rounded-xl transition-colors border border-transparent"
                 aria-label={t.close}
                 title={t.close}
               >
@@ -154,7 +144,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
           </div>
 
           {/* Browser Address Bar Subheader */}
-          <div className="flex items-center justify-between px-6 py-2 bg-slate-950/60 border-b border-white/5 text-xs text-slate-400 font-mono">
+          <div className="flex items-center justify-between px-6 py-2 bg-emerald-50 border-b border-emerald-100 text-xs text-slate-500 font-mono">
             <div className="flex items-center space-x-2 overflow-hidden text-ellipsis whitespace-nowrap max-w-md sm:max-w-lg">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400 flex-shrink-0" />
               <span className="text-slate-500">https://</span>
@@ -166,13 +156,13 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
           </div>
 
           {/* Modal Content Body */}
-          <div className="relative flex-1 bg-slate-950 overflow-hidden">
+          <div className="relative flex-1 bg-white overflow-hidden">
             {activeTab === 'iframe' ? (
               <div className="relative w-full h-full">
                 {/* Loading Overlay */}
                 {isLoading && (
-                  <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-slate-950/90 text-slate-300">
-                    <RefreshCw className="w-8 h-8 text-emerald-400 animate-spin mb-3" />
+                  <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-white/90 text-slate-900">
+                    <RefreshCw className="w-8 h-8 text-emerald-500 animate-spin mb-3" />
                     <p className="text-sm font-medium animate-pulse">{t.loading}</p>
                   </div>
                 )}
@@ -188,16 +178,16 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
               </div>
             ) : (
               /* Detailed Bio & Engineering Stack View */
-              <div className="w-full h-full p-8 overflow-y-auto bg-slate-900 text-slate-200 flex flex-col justify-between">
+              <div className="w-full h-full p-8 overflow-y-auto bg-white text-slate-900 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center space-x-3 mb-4">
                     <Sparkles className="w-6 h-6 text-emerald-300" />
-                    <h4 className="text-2xl font-heading font-bold text-white">
+                    <h4 className="text-2xl font-heading font-bold text-slate-900">
                       {member.name} - {language === 'id' ? 'Profil Keahlian' : 'Skill Profile'}
                     </h4>
                   </div>
-                  
-                  <p className="text-slate-300 text-base leading-relaxed mb-8 max-w-3xl">
+                   
+                  <p className="text-slate-600 text-base leading-relaxed mb-8 max-w-3xl">
                     {member.bio[language]}
                   </p>
 
@@ -218,7 +208,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
                   </div>
                 </div>
 
-                <div className="pt-6 border-t border-slate-800 flex items-center justify-between">
+                <div className="pt-6 border-t border-slate-200 flex items-center justify-between">
                   <a
                     href={member.portfolioUrl}
                     target="_blank"
@@ -230,7 +220,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
                   </a>
                   <button
                     onClick={() => setActiveTab('iframe')}
-                    className="px-5 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold rounded-xl transition-colors border border-white/10"
+                    className="px-5 py-3 bg-emerald-500 hover:bg-emerald-400 text-white font-semibold rounded-xl transition-colors"
                   >
                     {language === 'id' ? 'Kembali ke Pratinjau' : 'Back to Preview'}
                   </button>

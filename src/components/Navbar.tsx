@@ -1,13 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Globe, Menu, X, ArrowUpRight, Sparkles } from 'lucide-react';
+import diataskertasImg from '../assets/diataskertas.jpeg';
 import { useLanguage } from '../context/LanguageContext';
-import { useTheme } from '../context/ThemeContext';
 import { translations } from '../data/translations';
 
 export const Navbar: React.FC = () => {
   const { language, toggleLanguage } = useLanguage();
-  const { theme } = useTheme();
   const t = translations[language].nav;
 
   const [isScrolled, setIsScrolled] = useState(false);
@@ -49,52 +48,44 @@ export const Navbar: React.FC = () => {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5 }}
         className={`pointer-events-auto flex items-center justify-between w-full max-w-5xl transition-all duration-300 rounded-full border shadow-xl backdrop-blur-xl ${
-          theme === 'dark'
-            ? isScrolled
-              ? 'py-2.5 px-5 bg-slate-950/90 border-emerald-400/20 shadow-emerald-300/10 text-white'
-              : 'py-3.5 px-7 bg-slate-900/70 border-white/10 text-white'
-            : isScrolled
-              ? 'py-2.5 px-5 bg-white/90 border-slate-200 shadow-slate-200/50 text-slate-900'
-              : 'py-3.5 px-7 bg-white/80 border-slate-200/80 text-slate-900'
+          isScrolled
+            ? 'py-2.5 px-5 bg-white/90 border-slate-200 shadow-slate-200/50 text-slate-900'
+            : 'py-3.5 px-7 bg-white/80 border-slate-200/80 text-slate-900'
         }`}
       >
         {/* Brand Logo */}
-        <a href="#home" className="flex items-center space-x-2.5 group">
-          <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-emerald-500 to-lime-300 p-0.5 shadow-md group-hover:scale-105 transition-transform">
-            <div className="w-full h-full bg-slate-950 dark:bg-slate-950 light:bg-white rounded-full flex items-center justify-center">
-              <Sparkles className="w-4 h-4 text-emerald-400 group-hover:rotate-12 transition-transform" />
+        <a href="#home" className="flex items-center space-x-3 group">
+          <div className="w-9 h-9 rounded-full bg-white p-0.5 shadow-md group-hover:scale-105 transition-transform">
+            <div className="w-full h-full bg-emerald-100 rounded-full flex items-center justify-center overflow-hidden">
+              <img src={diataskertasImg} alt="Diatas Kertas" className="w-5 h-5 object-cover" />
             </div>
           </div>
-          <span className="font-heading font-extrabold text-xl tracking-tight text-slate-900 dark:text-white">
-            UsahaMaju<span className="text-emerald-500">.</span>
-          </span>
+          <div className="flex flex-col leading-tight">
+            <span className="font-heading font-extrabold text-xl tracking-tight text-emerald-900">
+              Diatas Kertas<span className="text-emerald-500">.</span>
+            </span>
+          </div>
         </a>
 
         {/* Desktop Nav Links */}
-        <div className={`hidden md:flex items-center space-x-1 p-1 rounded-full border ${
-          theme === 'dark'
-            ? 'bg-slate-950/60 border-white/10'
-            : 'bg-slate-100 border-slate-200'
-        }`}>
+        <div className="hidden md:flex items-center space-x-1 p-1 rounded-full border bg-emerald-50 border-emerald-100">
           {navLinks.map((link) => {
             const isActive = activeSection === link.id;
             return (
               <a
                 key={link.id}
                 href={link.href}
-                className={`relative px-4 py-1.5 text-xs font-semibold rounded-full transition-colors duration-200 ${
+                className={`relative flex-1 min-w-[100px] px-4 py-1.5 text-center text-xs font-semibold rounded-full transition-colors duration-200 ${
                   isActive
-                    ? 'text-white font-bold'
-                    : theme === 'dark'
-                      ? 'text-slate-400 hover:text-white'
-                      : 'text-slate-600 hover:text-slate-900'
+                            ? 'text-white font-bold'
+                    : 'text-emerald-700 hover:text-emerald-900'
                 }`}
               >
                 {isActive && (
-                  <motion.div
+                  <motion.span
                     layoutId="activeNavPill"
                     className="absolute inset-0 bg-emerald-500 rounded-full shadow-md"
-                    transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                    transition={{ type: 'spring', stiffness: 280, damping: 28 }}
                   />
                 )}
                 <span className="relative z-10">{link.label}</span>
@@ -108,33 +99,14 @@ export const Navbar: React.FC = () => {
           {/* Language Switcher */}
           <button
             onClick={toggleLanguage}
-            className={`flex items-center space-x-1.5 px-3 py-1.5 text-xs font-mono font-bold rounded-full border transition-all ${
-              theme === 'dark'
-                ? 'bg-slate-800/80 text-slate-300 hover:text-white border-white/10'
-                : 'bg-slate-100 text-slate-700 hover:text-slate-900 border-slate-200'
-            }`}
+            className="flex items-center space-x-1.5 px-3 py-1.5 text-xs font-mono font-bold rounded-full border transition-all bg-emerald-50 text-emerald-700 hover:text-emerald-900 border-emerald-100"
             title="Switch Language"
           >
             <Globe className="w-3.5 h-3.5 text-emerald-500" />
             <span className="uppercase">{language}</span>
           </button>
 
-          {/* Theme Toggle */}
-          {/* <button
-            onClick={toggleTheme}
-            className={`p-2 rounded-full border transition-all ${
-              theme === 'dark'
-                ? 'bg-slate-800/80 text-slate-300 hover:text-white border-white/10'
-                : 'bg-slate-100 text-slate-700 hover:text-slate-900 border-slate-200'
-            }`}
-            title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
-          >
-            {theme === 'dark' ? (
-              <Sun className="w-4 h-4 text-amber-400" />
-            ) : (
-              <Moon className="w-4 h-4 text-emerald-500" />
-            )}
-          </button> */}
+          {/* Theme toggle intentionally removed for light-only layout */}
 
           {/* Start Project CTA Button */}
           <a
@@ -148,11 +120,7 @@ export const Navbar: React.FC = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className={`md:hidden p-2 rounded-full border ${
-              theme === 'dark'
-                ? 'bg-slate-800 text-slate-300 border-white/10'
-                : 'bg-slate-100 text-slate-700 border-slate-200'
-            }`}
+            className="md:hidden p-2 rounded-full border bg-slate-100 text-slate-700 border-slate-200"
             aria-label="Toggle Menu"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -167,12 +135,7 @@ export const Navbar: React.FC = () => {
             initial={{ opacity: 0, y: -15 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -15 }}
-            className={`pointer-events-auto absolute top-20 left-4 right-4 border rounded-3xl p-6 shadow-2xl flex flex-col space-y-3 md:hidden ${
-              theme === 'dark'
-                ? 'bg-slate-900/95 border-white/15 text-white'
-                : 'bg-white/95 border-slate-200 text-slate-900'
-            }`}
-          >
+            className="pointer-events-auto absolute top-20 left-4 right-4 border rounded-3xl p-6 shadow-2xl flex flex-col space-y-3 md:hidden bg-white/95 border-slate-200 text-slate-900">
             {navLinks.map((link) => (
               <a
                 key={link.id}
@@ -181,9 +144,7 @@ export const Navbar: React.FC = () => {
                 className={`text-base font-semibold py-2.5 px-4 rounded-xl transition-colors ${
                   activeSection === link.id
                     ? 'bg-emerald-500 text-white'
-                    : theme === 'dark'
-                      ? 'text-slate-300 hover:bg-slate-800'
-                      : 'text-slate-700 hover:bg-slate-100'
+                    : 'text-slate-700 hover:bg-slate-100'
                 }`}
               >
                 {link.label}

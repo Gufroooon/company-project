@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import { Globe, ExternalLink } from 'lucide-react';
 import { FaGithub, FaLinkedin, FaInstagram } from 'react-icons/fa';
 import { useLanguage } from '../context/LanguageContext';
-import { useTheme } from '../context/ThemeContext';
 import type { TeamMember } from '../types';
 import { translations } from '../data/translations';
 import { PortfolioModal } from './PortfolioModal';
@@ -49,8 +48,8 @@ const teamMembers: TeamMember[] = [
     skills: ["Desain", "Konten", "Brand"],
     socials: {
       github: "https://github.com/Gufroooon",
-      linkedin: "https://linkedin.com",
-      instagram: "https://instagram.com",
+      linkedin: "https://linkedin.com/in/gufron-wicaksono-18960b365",
+      instagram: "https://instagram.com/wguproonnn",
       website: "https://portogufron.vercel.app/"
     },
     portfolioUrl: "https://portogufron.vercel.app/"
@@ -69,8 +68,8 @@ const teamMembers: TeamMember[] = [
     },
     skills: ["Katalog", "Copywriting", "Promosi"],
     socials: {
-      github: "https://github.com",
-      linkedin: "https://linkedin.com",
+      github: "https://github.com/EdgarMassimo",
+      linkedin: "https://linkedin.com/in/mohammad-ibnu-khalid-067144333",
       instagram: "https://instagram.com",
       website: "https://example.com"
     },
@@ -80,7 +79,6 @@ const teamMembers: TeamMember[] = [
 
 export const Team: React.FC = () => {
   const { language } = useLanguage();
-  const { theme } = useTheme();
   const t = translations[language].team;
 
   const [selectedMember, setSelectedMember] = useState<TeamMember | null>(null);
@@ -100,21 +98,15 @@ export const Team: React.FC = () => {
       <section id="team" className="py-20 px-4 sm:px-6 lg:px-8">      <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="flex flex-col items-center text-center mb-16 space-y-4">
-          <span
-            className={`px-4 py-1.5 rounded-full font-mono text-xs font-bold uppercase tracking-widest border ${
-              theme === 'dark'
-                ? 'bg-emerald-400/10 text-emerald-300 border-emerald-400/20'
-                : 'bg-emerald-50 text-emerald-700 border-emerald-200'
-            }`}
-          >
+          <span className="px-4 py-1.5 rounded-full font-mono text-xs font-bold uppercase tracking-widest border bg-emerald-50 text-emerald-700 border-emerald-200">
             {t.tag}
           </span>
 
-          <h2 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl text-slate-900 dark:text-white tracking-tight max-w-3xl">
+          <h2 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl text-slate-700 tracking-tight max-w-3xl">
             {t.title}
           </h2>
 
-          <p className="text-slate-600 dark:text-slate-300 text-lg max-w-2xl leading-relaxed">
+          <p className="text-slate-600 text-lg max-w-2xl leading-relaxed">
             {t.subtitle}
           </p>
         </div>
@@ -128,11 +120,7 @@ export const Team: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.12 }}
-              className={`rounded-3xl border transition-all duration-300 p-8 flex flex-col items-center text-center group hover:-translate-y-1.5 relative overflow-hidden shadow-xl ${
-                theme === 'dark'
-                  ? 'glass-card bg-slate-900/90 border-white/15 hover:border-emerald-400/50 text-white'
-                  : 'bg-white border-emerald-100 hover:border-emerald-300 text-slate-900 shadow-emerald-100/60'
-              }`}
+              className="rounded-3xl border transition-all duration-300 p-8 flex flex-col items-center text-center group hover:-translate-y-1.5 relative overflow-hidden shadow-xl bg-white border-emerald-100 hover:border-emerald-300 text-slate-900 shadow-emerald-100/60"
             >
               {/* Top Accent Line */}
               <div className="absolute top-0 inset-x-0 h-2 bg-gradient-to-r from-emerald-500 via-green-300 to-lime-300 opacity-80 group-hover:h-3 transition-all" />
@@ -143,33 +131,29 @@ export const Team: React.FC = () => {
                   <img
                     src={member.image}
                     alt={member.name}
-                    className="w-full h-full rounded-full object-cover border-2 border-white dark:border-slate-900"
+                    className="w-full h-full rounded-full object-cover border-2 border-white"
                   />
                 </div>
                 <div
-                  className="absolute bottom-1 right-1 w-6 h-6 rounded-full bg-emerald-500 border-4 border-white dark:border-slate-900 shadow-md"
+                  className="absolute bottom-1 right-1 w-6 h-6 rounded-full bg-emerald-500 border-4 border-white shadow-md"
                   title="Active & Available"
                 />
               </div>
 
               {/* Member Full Name */}
-              <h3 className="font-heading font-bold text-2xl text-slate-900 dark:text-white tracking-tight mb-1">
+              <h3 className="font-heading font-bold text-2xl text-slate-900 tracking-tight mb-1">
                 {member.name}
               </h3>
 
               {/* Member Role */}
               <div
-                className={`text-xs font-mono font-bold uppercase tracking-wider mb-4 px-3 py-1 rounded-full border ${
-                  theme === 'dark'
-                    ? 'bg-emerald-400/10 text-emerald-300 border-emerald-400/20'
-                    : 'bg-emerald-50 text-emerald-700 border-emerald-200'
-                }`}
+                className="text-xs font-mono font-bold uppercase tracking-wider mb-4 px-3 py-1 rounded-full border bg-emerald-50 text-emerald-700 border-emerald-200"
               >
                 {member.role[language]}
               </div>
 
               {/* Member Bio Description */}
-              <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-6">
+              <p className="text-slate-600 text-sm leading-relaxed mb-6">
                 {member.bio[language]}
               </p>
 
@@ -178,11 +162,7 @@ export const Team: React.FC = () => {
                 {member.skills.slice(0, 3).map((skill) => (
                   <span
                     key={skill}
-                    className={`px-2.5 py-1 text-[10px] font-mono font-semibold rounded-lg border ${
-                      theme === 'dark'
-                        ? 'bg-slate-950/80 text-slate-300 border-white/5'
-                        : 'bg-slate-100 text-slate-700 border-slate-200'
-                    }`}
+                    className="px-2.5 py-1 text-[10px] font-mono font-semibold rounded-lg border bg-slate-100 text-slate-700 border-slate-200"
                   >
                     {skill}
                   </span>
@@ -196,11 +176,7 @@ export const Team: React.FC = () => {
                     href={member.socials.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`p-2.5 rounded-xl border transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 ${
-                      theme === 'dark'
-                        ? 'bg-slate-950/60 text-slate-400 hover:text-white hover:bg-emerald-500 border-white/5'
-                        : 'bg-emerald-50 text-slate-600 hover:text-white hover:bg-emerald-500 border-emerald-100'
-                    }`}
+                    className="p-2.5 rounded-xl border transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 bg-emerald-50 text-slate-600 hover:text-white hover:bg-emerald-500 border-emerald-100"
                     aria-label={`${member.name} GitHub Profile`}
                   >
                     <FaGithub className="w-4 h-4" />
@@ -211,11 +187,7 @@ export const Team: React.FC = () => {
                     href={member.socials.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`p-2.5 rounded-xl border transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 ${
-                      theme === 'dark'
-                        ? 'bg-slate-950/60 text-slate-400 hover:text-white hover:bg-emerald-500 border-white/5'
-                        : 'bg-emerald-50 text-slate-600 hover:text-white hover:bg-emerald-500 border-emerald-100'
-                    }`}
+                    className="p-2.5 rounded-xl border transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 bg-emerald-50 text-slate-600 hover:text-white hover:bg-emerald-500 border-emerald-100"
                     aria-label={`${member.name} LinkedIn Profile`}
                   >
                     <FaLinkedin className="w-4 h-4" />
@@ -226,41 +198,25 @@ export const Team: React.FC = () => {
                     href={member.socials.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`p-2.5 rounded-xl border transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 ${
-                      theme === 'dark'
-                        ? 'bg-slate-950/60 text-slate-400 hover:text-white hover:bg-emerald-500 border-white/5'
-                        : 'bg-emerald-50 text-slate-600 hover:text-white hover:bg-emerald-500 border-emerald-100'
-                    }`}
+                    className="p-2.5 rounded-xl border transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 bg-emerald-50 text-slate-600 hover:text-white hover:bg-emerald-500 border-emerald-100"
                     aria-label={`${member.name} Instagram Profile`}
                   >
                     <FaInstagram className="w-4 h-4" />
                   </a>
                 )}
-                {member.socials.website && (
-                  <a
-                    href={member.socials.website}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={`p-2.5 rounded-xl border transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 ${
-                      theme === 'dark'
-                        ? 'bg-slate-950/60 text-slate-400 hover:text-white hover:bg-emerald-500 border-white/5'
-                        : 'bg-emerald-50 text-slate-600 hover:text-white hover:bg-emerald-500 border-emerald-100'
-                    }`}
-                    aria-label={`${member.name} Personal Website`}
-                  >
-                    <Globe className="w-4 h-4" />
-                  </a>
-                )}
               </div>
 
-              {/* View Portfolio Button */}
-              <button
-                onClick={() => handleOpenPortfolio(member)}
+              {/* View Portfolio Link */}
+              <a
+                href={member.portfolioUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-full mt-auto py-3.5 px-6 bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600 text-white font-heading font-bold text-sm rounded-2xl shadow-lg hover:shadow-emerald-300/40 transition-all flex items-center justify-center space-x-2 border border-emerald-300/50 group-hover:scale-[1.02] focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300 focus-visible:ring-offset-2"
+                aria-label={t.viewPortfolio}
               >
                 <span>{t.viewPortfolio}</span>
                 <ExternalLink className="w-4 h-4" />
-              </button>
+              </a>
             </motion.div>
           ))}
         </div>

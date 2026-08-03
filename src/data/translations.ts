@@ -97,7 +97,7 @@ export const translations = {
       tag: "TIM KAMI",
       title: "Tim kecil yang fokus membuat website usaha dengan hasil rapi.",
       subtitle: "Kami menggabungkan desain, penulisan konten, dan pengembangan website agar pemilik usaha tidak perlu bingung mulai dari mana.",
-      viewPortfolio: "Lihat Contoh Karya",
+      viewPortfolio: "Lihat Portofolio Kami",
       modal: {
         title: "Contoh Karya Website",
         livePreview: "Pratinjau Website",
@@ -140,7 +140,7 @@ export const translations = {
       quickLinks: "Menu",
       services: "Layanan",
       legal: "Kebijakan Privasi - Syarat Layanan",
-      copyright: "2026 UsahaMaju Web. All rights reserved."
+      copyright: "2026 Diatas Kertas Web. All rights reserved."
     }
   },
   en: {
@@ -241,7 +241,7 @@ export const translations = {
       tag: "OUR TEAM",
       title: "A focused team for clean and practical business websites.",
       subtitle: "We combine design, content planning, and website development so business owners can start with confidence.",
-      viewPortfolio: "View Work Samples",
+      viewPortfolio: "View Our Portfolio",
       modal: {
         title: "Website Work Sample",
         livePreview: "Website Preview",
@@ -284,7 +284,7 @@ export const translations = {
       quickLinks: "Menu",
       services: "Services",
       legal: "Privacy Policy - Terms",
-      copyright: "2026 UsahaMaju Web. All rights reserved."
+      copyright: "2026 Diatas Kertas Web. All rights reserved."
     }
   }
 };
