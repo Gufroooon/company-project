@@ -21,7 +21,6 @@ export interface TeamMember {
     twitter?: string;
     website?: string;
   };
-  skills: string[];
 }
 
 export interface ServiceItem {

@@ -191,21 +191,6 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ member, isOpen, 
                     {member.bio[language]}
                   </p>
 
-                  <div className="mb-8">
-                    <h5 className="text-sm font-mono uppercase tracking-wider text-slate-400 font-semibold mb-4">
-                      {t.skillsTitle}
-                    </h5>
-                    <div className="flex flex-wrap gap-2">
-                      {member.skills.map((skill, idx) => (
-                        <span
-                          key={idx}
-                          className="px-4 py-2 text-sm font-semibold rounded-xl bg-emerald-400/10 text-emerald-300 border border-emerald-400/20 shadow-sm"
-                        >
-                          {skill}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
                 </div>
 
                 <div className="pt-6 border-t border-slate-200 flex items-center justify-between">

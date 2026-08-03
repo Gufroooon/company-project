@@ -17,14 +17,13 @@ const teamMembers: TeamMember[] = [
     name: "Farras Ghalyandra",
     image: farrasImg,
     role: {
-      id: "Pengembang Website",
-      en: "Website Developer"
+      id: "Frontend Developer",
+      en: "Frontend Developer"
     },
     bio: {
-      id: "Membangun website yang cepat, rapi, dan nyaman dibuka dari HP maupun laptop.",
-      en: "Builds fast, clean websites that work comfortably on phones and laptops."
+      id: "Membangun antarmuka website yang responsif, cepat, dan nyaman digunakan di HP maupun desktop.",
+      en: "Builds responsive, fast frontend interfaces that feel comfortable on phones and desktop."
     },
-    skills: ["Website", "SEO Dasar", "WhatsApp"],
     socials: {
       github: "https://github.com/ghalyandraf",
       linkedin: "https://www.linkedin.com/in/farras-ghalyandra-644304387/",
@@ -38,14 +37,13 @@ const teamMembers: TeamMember[] = [
     name: "Gufron Wicaksono",
     image: gufronImg,
     role: {
-      id: "Desainer Tampilan",
-      en: "Website Designer"
+      id: "Backend Developer",
+      en: "Backend Developer"
     },
     bio: {
-      id: "Merancang tampilan website agar informasi usaha mudah dibaca dan terlihat profesional.",
-      en: "Designs website pages so business information is easy to read and looks professional."
+      id: "Membangun logika dan layanan server agar website berjalan stabil dan data tersaji dengan andal.",
+      en: "Builds server logic and backend services so the website runs stable and data is served reliably."
     },
-    skills: ["Desain", "Konten", "Brand"],
     socials: {
       github: "https://github.com/Gufroooon",
       linkedin: "https://linkedin.com/in/gufron-wicaksono-18960b365",
@@ -63,10 +61,9 @@ const teamMembers: TeamMember[] = [
       en: "Website Content Specialist"
     },
     bio: {
-      id: "Membantu menyusun struktur halaman, katalog, dan kalimat promosi yang mudah dipahami pelanggan.",
-      en: "Helps organize page structure, catalog content, and clear promotional copy."
+      id: "Menyusun struktur halaman, katalog, dan teks promosi agar pesan usaha tersampaikan jelas kepada pelanggan.",
+      en: "Organizes page structure, catalogs, and promotional copy so the business message is clear to customers."
     },
-    skills: ["Katalog", "Copywriting", "Promosi"],
     socials: {
       github: "https://github.com/EdgarMassimo",
       linkedin: "https://linkedin.com/in/mohammad-ibnu-khalid-067144333",
@@ -156,18 +153,6 @@ export const Team: React.FC = () => {
               <p className="text-slate-600 text-sm leading-relaxed mb-6">
                 {member.bio[language]}
               </p>
-
-              {/* Skill Tags */}
-              <div className="flex flex-wrap justify-center gap-1.5 mb-8">
-                {member.skills.slice(0, 3).map((skill) => (
-                  <span
-                    key={skill}
-                    className="px-2.5 py-1 text-[10px] font-mono font-semibold rounded-lg border bg-slate-100 text-slate-700 border-slate-200"
-                  >
-                    {skill}
-                  </span>
-                ))}
-              </div>
 
               {/* Social Icons */}
               <div className="flex items-center space-x-3 mb-8">
