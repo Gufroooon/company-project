@@ -1,7 +1,6 @@
 import React from 'react';
 import { ArrowUp } from 'lucide-react';
 import diataskertasImg from '../assets/diataskertas.jpeg';
-import { FaGithub, FaLinkedin, FaTwitter } from 'react-icons/fa';
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../data/translations';
 

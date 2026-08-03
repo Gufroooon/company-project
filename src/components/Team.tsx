@@ -57,8 +57,8 @@ const teamMembers: TeamMember[] = [
     name: "Mohammad Ibnu Khalid",
     image: member3Img,
     role: {
-      id: "Spesialis Konten Website",
-      en: "Website Content Specialist"
+      id: "Project Manager",
+      en: "Project Manager"
     },
     bio: {
       id: "Menyusun struktur halaman, katalog, dan teks promosi agar pesan usaha tersampaikan jelas kepada pelanggan.",

@@ -6,8 +6,8 @@ import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../data/translations';
 
 // Nomor WhatsApp tujuan (format internasional, tanpa + / spasi)
-const WHATSAPP_NUMBER = '628872235587';
-const DISPLAY_WHATSAPP_NUMBER = '08872235587';
+const WHATSAPP_NUMBER = '6285939321771';
+const DISPLAY_WHATSAPP_NUMBER = '085939321771';
 const MAP_LAT = -6.594711598344686;
 const MAP_LNG = 106.74786909518572;
 // Embed Google Maps tanpa perlu API key (pakai mode "output=embed")
